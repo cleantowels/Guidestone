@@ -41,9 +41,9 @@ Counted strictly, 67 functions aren't identical: two more (`mrRegionDraw` and `a
 
 ### Progress by area and file
 
-A file counts as matching only when every one of its functions does.
+A file counts as matching only when every one of its functions does. Of the 281 compiled files, 8 contain no functions in this build, so 273 are listed.
 
-![Matching code by area|700](../progress/areas.svg)
+![Matching code by area](../progress/areas.svg)
 
 | Area                  | What it is                                                | Matching files | Matching functions | Matching code |
 | --------------------- | --------------------------------------------------------- | -------------: | -----------------: | ------------: |

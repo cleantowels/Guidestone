@@ -46,7 +46,7 @@ The mission scripts match completely in both builds, because Visual C++ compiles
 
 ### The three functions our changes break
 
-`cloudCreateSystem` (`Game/clouds.c`), `R2atdockpathstart` (`Game/dock.c`), `nebSetFog` (`Game/nebulae.c`) match with the unmodified compiler, but not with ours. All three depend on how the compiler's memory happens to be arranged ([why](COMPILER-INTERNALS.md#1-operands-are-sorted-by-memory-address)), and our changes shift that arrangement. We count them as open.
+`cloudCreateSystem` (`Game/clouds.c`), `R2atdockpathstart` (`Game/dock.c`), `nebSetFog` (`Game/nebulae.c`) match with the unmodified compiler, but not with ours. All three seem to depend on how the compiler's memory happens to be arranged ([why](COMPILER-INTERNALS.md#1-operands-are-sorted-by-memory-address)), and our changes shift that arrangement. We count them as open.
 
 ## Could the changes simply be tailored to fit?
 

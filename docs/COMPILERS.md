@@ -6,9 +6,9 @@
 
 | Code | Compiler | Status |
 | --- | --- | --- |
-| Most of the RDN debug build; 38 files of retail 1.05 | Microsoft Visual C++ 5.0 with Service Pack 3 | identified and available |
+| Most of the RDN debug build; 39 files of retail 1.05 | Microsoft Visual C++ 5.0 with Service Pack 3 | identified and available |
 | 2 files of the RDN debug build | Intel C/C++ 4.0 **Beta-2, build 98324** | identified, **missing** |
-| 242 files of retail 1.05 | Intel C/C++ 4.0, very probably the same build | **missing** |
+| 242 files of retail 1.05 | Intel C/C++ 4.0, probably the same build | **missing** |
 | Mission scripts | Relic's `kas2c`, then Visual C++ | included in the RDN release |
 
 ## Contents
@@ -36,7 +36,7 @@ The debug build of `Homeworld.exe`, `rgl.dll` and `rglsw.dll` all contain the te
 
 Retail has no debug information, so it doesn't name its compiler. Three things point to Beta-2:
 
-1. **Its own code is in there.** These functions of `shader.c` are in retail 1.05 byte for byte as Beta-2 compiled them for the RDN debug build. Build 99100 was tried with 61 different setups and never produced any of them.
+1. **Its own code is in there.** These functions of `shader.c` are in retail 1.05 byte for byte as Beta-2 compiled them for the RDN debug build. Unmodified build 99100 was tried with 61 different setups and never produced any of them.
 
    | Function | Bytes compared | Beta-2's code against retail | Best of 61 setups with 99100 |
    | --- | ---: | --- | --- |
@@ -55,13 +55,13 @@ Retail has no debug information, so it doesn't name its compiler. Three things p
 
 3. **Intel's update notes.** Build 99057 changed when the stack is aligned, and build 99078 improved certain 64-bit comparisons. Retail still behaves the old way in both areas.
 
-**So retail was built with something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A neighboring beta or the first official release, 99026, can't be ruled out. The same compiler seems to have been used from 1.0 to 1.05: the JPEG library, which doesn't depend on Relic's own code, is identical in all of them.
+**This points to something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A neighboring beta or the first official release, 99026, can't be ruled out. The same compiler seems to have been used from 1.0 to 1.05: the JPEG library, which doesn't depend on Relic's own code, is identical in all of them.
 
 ## Known builds of Intel's compiler
 
 | Build | Date, if the number is one | Found? | |
 | --- | --- | --- | --- |
-| 3.0, 98309 | Nov 5, 1998 | **yes** | An update to the older 3.0. 31 of 32 functions of `shader.c` come out different |
+| 3.0, 98309 | Nov 5, 1998 | **yes** | An update to the older 3.0. Nearly all functions of `shader.c` come out different |
 | **4.0 Beta-2, 98324** | **Nov 20, 1998** | **no** | |
 | 4.0, 99026 | Jan 26, 1999 | no | The first official release |
 | 4.0, 99057 | Feb 26, 1999 | no | Update |
@@ -115,7 +115,7 @@ We run it under [wibo](https://github.com/decompals/wibo) with the memory model 
 
 ## The search for Beta-2's differences
 
-The functions still open come down to how Beta-2 arranged its own memory. We've tried to find the difference by simulating the compiler's memory with changed rules and checking which setup puts everything in the right order.
+We think the functions still open come down to how Beta-2 arranged its own memory. We've tried to find the difference by simulating the compiler's memory with changed rules and checking which setup puts everything in the right order.
 
 **The reference** is code where only the compiler is unknown: 13 files of Relic's graphics drivers, which Beta-2 is known to have built, and 30 files of the game that use none of Relic's own headers.
 

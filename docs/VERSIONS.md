@@ -37,13 +37,13 @@ What the readme files say:
 
 ## What changed in the executable
 
-Compared piece by piece, with addresses masked, in the code built by Intel's compiler:
+Compared piece by piece, with addresses masked, in Relic's own code:
 
 | Step | Result |
 | --- | --- |
 | 1.0 to 1.03 | Few changes. Nothing else shifted |
-| **1.03 to 1.04** | **The big step.** Much of the code changed, and so did at least some shared headers. 44 unchanged pieces of code in 25 files come out in a different order |
-| 1.04 to 1.05 | Only `commandlayer`, `tactics` and `univupdate` have changed code. Everything else is identical except for shifted addresses |
+| **1.03 to 1.04** | **The big step.** Much of the code changed, and so did at least some shared headers. In the files built with Intel's compiler, 44 otherwise unchanged pieces of code come out in a different order |
+| 1.04 to 1.05 | Only `commandlayer` (built with Intel's compiler), `tactics` and `univupdate` (built with Visual C++) have changed code. Everything else is identical except for shifted addresses |
 
 So there are really two pairs: 1.0 with 1.03, and 1.04 with 1.05.
 

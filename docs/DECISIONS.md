@@ -43,15 +43,17 @@ By making one kind of record in the stand-in compiler 8 bytes larger, the last 4
 
 The RDN source is newer than 1.05. These patches take later changes back. Relic's release includes a file, `OEMVersion.txt`, that lists the files and fixes of the later OEM version 1.051. Most of our patches are on that list.
 
+"Very likely" means an exact match that is also backed by Relic's own list or by data in retail. "Probable" means an exact match only.
+
 | # | Patch | Evidence | Level |
 | ---: | --- | --- | --- |
-| 1 | Version text `HomeworldV1C`, `06.1` back to `HomeworldV1B`, `05` | Retail contains this text | proven |
-| 2 | Mission 8: Spanish and Italian texts removed, two titles in plain English | Retail's tables have three languages here; two functions match | proven |
-| 3 | No limit on build jobs per ship class | Its names and tables don't exist in retail; `cmIncrement` matches | proven |
-| 4 | No damage limit for kamikaze strike craft | `kamikazeCheck` matches. Relic's list: "Kamikaze damage reduced" | proven |
-| 5 | Support ships can target themselves | `mouseLDoubleClick` matches. Relic's list: "Support frigates cannot support themselves" | proven |
-| 6 | Player names in chat use the normal chat color | Two functions match. Relic's list: "User name text in multiplayer is white" | proven |
-| 7 | Mission 5 (OEM): `WideScreenOut` back to `WideScreenIn` | Retail calls the other function | proven |
+| 1 | Version text `HomeworldV1C`, `06.1` back to `HomeworldV1B`, `05` | Retail contains this text | very likely |
+| 2 | Mission 8: Spanish and Italian texts removed, two titles in plain English | Retail's tables have three languages here; two functions match | very likely |
+| 3 | No limit on build jobs per ship class | Its names and tables don't exist in retail; `cmIncrement` matches | very likely |
+| 4 | No damage limit for kamikaze strike craft | `kamikazeCheck` matches. Relic's list: "Kamikaze damage reduced" | very likely |
+| 5 | Support ships can target themselves | `mouseLDoubleClick` matches. Relic's list: "Support frigates cannot support themselves" | very likely |
+| 6 | Player names in chat use the normal chat color | Two functions match. Relic's list: "User name text in multiplayer is white" | very likely |
+| 7 | Mission 5 (OEM): `WideScreenOut` back to `WideScreenIn` | Retail calls the other function | very likely |
 | 8 | `scriptSetBitUword`: `udword readval` back to `uword readval` | Matches exactly, and would have been a real bug worth fixing. But nothing else in the game can confirm it, and the compiler could be the cause | **probable** |
 
 Without any one of these patches, exactly the functions or data it's meant for stop matching.
@@ -60,7 +62,7 @@ Without any one of these patches, exactly the functions or data it's meant for s
 
 ## 3. The 13 compiler changes
 
-The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Open" is the number of functions of retail 1.05 that didn't match after each change, starting from 195. Later corrections outside the compiler brought it down to 65. [UNMODIFIED-COMPILER.md](UNMODIFIED-COMPILER.md) compares the results with and without these changes, function by function.
+The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Open" is the number of functions of retail 1.05 that didn't match after each change, starting from 195. "Confidence" says how well we can show that the change is needed, not that Beta-2 worked exactly this way inside. Later corrections outside the compiler brought the number down to 65. [UNMODIFIED-COMPILER.md](UNMODIFIED-COMPILER.md) compares the results with and without these changes, function by function.
 
 | # | What Beta-2 did differently | Open after | Confidence |
 | ---: | --- | ---: | --- |
@@ -78,11 +80,11 @@ The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Ope
 | 12 | Left inner calculations unsorted in certain places | 71 | strong |
 | 13 | Updated its loop statistics once, not twice | 67 | modest; one function |
 
-*Changes 8 and 9 were introduced together. Some were improved later, which accounts for the remaining steps.*
+*Changes 8 and 9 were introduced together. Some were improved later, which accounts for the remaining steps. The numbers were counted at the time, before patch 8 and an additional check, so they can differ by one or two from today's way of counting.*
 
 **The best outside check** is code these rules weren't made for. When we first tried them on two graphics drivers that Beta-2 is known to have built, the share of identical functions rose from 61% to 85%.
 
-**What a review found:** none of the changes is wrong, but several probably reach the right result in a different way than Beta-2 did. For changes 1 and 12, a simpler rule gives exactly the same code for the whole game.
+**What a review found:** it didn't show any of the changes to be wrong, but several probably reach the right result in a different way than Beta-2 did. For changes 1 and 12, a simpler rule gives exactly the same code for the whole game.
 
 **A known flaw:** change 11 uses a routine from Intel C 3.0. In one of 350 test programs, our version of it produced wrong code. Both places in Homeworld that use it match retail exactly, so the game isn't affected.
 

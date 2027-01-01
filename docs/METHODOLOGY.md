@@ -28,11 +28,13 @@ Relic's original Intel compiler, 4.0 Beta-2, hasn't been found. We work with a l
 | **Certain** | What differs between two official versions of the executable | Measured directly, without our compiler |
 | **Very likely** | Seven of the eight source patches | Exact matches, backed by Relic's own list of changes or by data in retail |
 | **Likely** | Retail was built with Beta-2 | Indirect evidence only. A neighboring build is possible |
-| **Likely** | Relic's source is right for the functions that are still open | Most of them match under some conditions, but never all at once |
+| **Likely** | Relic's source is right for the functions that are still open | Each of them matches with at least one of 33 compiler variants, but never all at once |
 | **Assumed** | How Beta-2 worked inside, including our 13 changes | Inferred from its output. We've never seen Beta-2 itself |
 | **Unknown** | Why exactly the last 65 functions differ | We think it's the compiler's memory layout, but can't prove it |
 
 **What the real compiler would settle:** whether our changes describe it correctly, whether patch 8 is a real source change, and whether each open function is a compiler difference or a source difference we've missed. Some conclusions on these pages may turn out to be wrong then, and we'll correct them.
+
+**Not verified by others yet:** all checks so far were made within this project. No outside person has repeated them.
 
 ## What is not allowed
 
@@ -59,7 +61,7 @@ One of our eight patches doesn't meet the third point. It's labelled "probable".
 
 Each change to the stand-in compiler is tested in these ways, as far as they apply:
 
-1. **The whole game.** All 242 Intel-built files are compiled. It has to help more than the function it was made for, or at least break nothing.
+1. **The whole game.** All 242 Intel-built files are compiled. It has to help more than the function it was made for, or at least break nothing. If a function stops matching, we look for the reason. That happened with [three functions](UNMODIFIED-COMPILER.md#the-three-functions-our-changes-break), which now count as open.
 2. **Files it wasn't made for**, especially code known to be built by Beta-2: the RDN debug build and Relic's graphics drivers.
 3. **Rival explanations.** Other rules that would explain the same thing are tried and ruled out.
 4. **Predictions.** Where possible, we write down beforehand which functions should change.
@@ -80,7 +82,7 @@ Each change to the stand-in compiler is tested in these ways, as far as they app
 
 ## Mistakes, and what we changed
 
-In late December 2026, reviews showed that some of our analysis tools had silently dropped data and counted failed runs as results. We rebuilt them, and set aside every conclusion about the compiler's memory until it's repeated. The match counts weren't affected, because they come from comparing the finished files directly. Since then:
+In late December 2026, reviews showed that some of our analysis tools had silently dropped data and counted failed runs as results. We rebuilt them, and set aside every conclusion about the compiler's memory until it's repeated. What these pages say about it has been repeated since, or is marked as an assumption. The match counts weren't affected, because they come from comparing the finished files directly. Since then:
 
 - a tool has to account for all of its input, or its result is invalid;
 - an important result needs a second, *different* method, because repeating the same one confirms nothing;

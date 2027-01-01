@@ -28,7 +28,7 @@ For `a * b` or `a + b`, the order of the two values doesn't change the result, s
 
 We checked this rule against a full recording of the compiler at work: it explains all 136,828 sort values in the 242 files of the game.
 
-**The consequence:** if the records are arranged differently in memory, `a * b` can become `b * a`. That's why the 65 open functions are so stubborn. When we vary the memory layout, nearly every one of them matches retail in at least one variation, but never all at once. It suggests that their source is right, without proving it.
+**The consequence:** if the records are arranged differently in memory, `a * b` can become `b * a`. We think that's why the last 65 functions are so stubborn. We compiled the game with 33 variants of the compiler that arrange their memory differently. **Every one of the 65 functions matches retail exactly in at least one of them, but never all at once.** That suggests, without proving it, that their source is right.
 
 The same effect is known from Visual C++ 5.0, where the order depends on how many names were declared before. In Intel's compiler it depends on real addresses, which makes it harder to control.
 
@@ -82,6 +82,6 @@ When a block of inline assembly contains jump labels, Beta-2 writes one more lin
 
 ## What is not decoded yet
 
-- **Which free block Beta-2 takes next.** This is what's left of the whole problem.
+- **Which free block Beta-2 takes next.** We think this is what's left of the whole problem.
 - The exact formula for aligning the stack.
 - What one flag means that Beta-2 seems to ignore when it checks for overlapping memory. One function depends on it.

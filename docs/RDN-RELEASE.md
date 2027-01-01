@@ -15,7 +15,7 @@ The source calls itself `HomeworldV1C`, minor version `06.1`. The last official 
 | Folder | Files | What it holds |
 | --- | ---: | --- |
 | `src/` | 897 | The source code: about 450,000 lines of C and C++, with headers and comments ([SOURCE-TREE.md](SOURCE-TREE.md)) |
-| `exe/` | 6 | A debug build of `Homeworld.exe` ([DEBUG-BUILD.md](DEBUG-BUILD.md)), the graphics drivers `rgl.dll`, `rglsw.dll` and `rgld3d.dll`, and `binkw32.dll` |
+| `exe/` | 6 | A debug build of `Homeworld.exe` ([DEBUG-BUILD.md](DEBUG-BUILD.md)), the graphics drivers `rgl.dll`, `rglsw.dll` and `rgld3d.dll`, `binkw32.dll`, and the graphics card settings `devstats.dat` |
 | `Lib/` | 24 | Ready-made libraries: WON Titan (multiplayer), DirectX and 3dfx |
 | `obj/` | 12 | Four audio files, compiled only: `dct`, `fqcodec`, `fqeffect`, `fquant` |
 | `tools/` | 838 | Relic's in-house tools, many with source. Includes `wmake` and `kas2c`, which the build needs |

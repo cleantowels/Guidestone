@@ -4,6 +4,8 @@ Relic's 2003 release contains a debug build of `Homeworld.exe`, made from the ve
 
 > **Please note:** the compilers of this build are certain, because the file names them. Our rebuild still uses a stand-in for the missing Intel compiler. See [How sure we are](METHODOLOGY.md#how-sure-we-are).
 
+**We call this version "1.06"**, because its source is slightly newer than retail 1.05 ([RDN-RELEASE.md](RDN-RELEASE.md#it-isnt-the-source-of-retail-105)).
+
 ## What it is
 
 | | |
@@ -41,7 +43,7 @@ Two graphics drivers in the same release, `rgl.dll` and `rglsw.dll`, name the sa
 | Program (4,814,848 bytes) | 672 bytes differ: four functions and the constants of `shader.c` | **4 bytes differ**, in `shMultiplyHMatByHMatRot` |
 | Debug information | | 327 bytes differ, all unused filler |
 
-Relic's source is used without any change. What's copied from the original, and why, is in [DECISIONS.md](DECISIONS.md#values-copied-from-the-original).
+Relic's source is used without any change, apart from the [Bink header](BINK.md) that was missing. What's copied from the original, and why, is in [DECISIONS.md](DECISIONS.md#values-copied-from-the-original).
 
 ### The filler
 
