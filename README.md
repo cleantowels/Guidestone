@@ -1,14 +1,15 @@
 # Project Guidestone
 
-**A byte-exact rebuild of Relic's *Homeworld* (1999)**: the source code Relic released in 2003, built with the same compilers Relic used, turned back into the original `Homeworld.exe`.
+The goal of Project Guidestone is to create **a byte-exact rebuild of Relic Entertainment's *Homeworld* (1999)** using the source code Relic Entertainment released in 2003, utilizing the same compilers and software that Relic Entertainment. We aim to locate and fill in any missing technical gaps as it pertains to the original software, tooling, and other documentation that Relic Entertainment would have used to build Homeworld from their official source code.
 
-**This repository is not a port or a modernisation**; it's a reference for how the original game was built, for preservation and for anyone who wants to know exactly what Relic shipped.
+**This project is not a port or a modernization**; it will serve as a reference for how the original game was built, for game preservation purposes so that anyone who wants to know exactly what Relic Entertainment used to ship the original game late 90s has that information.
 
-It's also not a decompilation in the usual sense. Most projects like this have the compiler and have to recover the source. Here it's the other way round: Relic published the source through the Relic Developer's Network (RDN), but it's slightly newer than any version players ever had.
+It's also not a decompilation in the usual sense or even in large part. Some decomp projects have the compiler and have to recover the source, others have nothing and have to work entirely backwards from the naked binary. Here it's the other way round: Relic Entertainment published the source through the Relic Developer's Network (RDN) of a specific version of Homeworld. That release include *nearly* everything one would need to rebuild Homeworld from the source code, but did not include certain items due to licensing, or just did not think to specifically notate details for specific versions of software used in the build process for Homeworld. 
 
-The long-term goal of this project is to give the Homeworld community and other fans of the franchise a full source code history of the game: all official retail versions, the Raider Retreat standalone missions, the multiplayer beta, and any other demo or pre-release versions.
+Lastly, the source code for the Homeworld that was released is slightly newer than any official retail version of the game. Because of this, additional goals are to recreate the source code *changes* for all other official retail versions of the game as Relic did not provide any sort of source code history or changes for those versions of the game. Lastly, if possible we also hope to take the same approach to the Raider Retreat standalone missions, the multiplayer beta release, and any other demo or pre-release versions. 
 
 This project would then aim to be used as core reference for any future Homeworld 1 preservation project should any other unknown versions of the game be discovered.
+
 
 ## Status
 
@@ -45,15 +46,14 @@ So most of the result doesn't depend on our changes. [UNMODIFIED-COMPILER.md](do
 
 ## How it's done
 
-I'm a Microsoft Systems Engineer and Systems Architect in my day, not a game developer. I've taken some C programming courses in my past and have a strong grasp of ideas for scripting as a whole and other related concepts, but I'm not even at amateur level when it comes to engine design or software development. I like to say that I know enough to be dangerous and have the chops to work through a problem reasonably well. That said I know where my technical limitations are and am confident enough to say that a lot of this is above my paygrade (but I'm here to learn). Most of the technical work is done by an AI model *(Anthropic's Claude)* using Opus/Sonnet 5.5 and 5.6 to handle a good amount of analysis, scripting, other misc tools, and a good amount of the more technical writing. I direct the project, make the decisions and test the game. "We" on these pages means both of us. If the documentation is inaccurate or wrong in any particular section or area, please let me know so that I may make corrections.
+I'm a Microsoft Systems Engineer and Systems Architect in my career, not a game developer. I've taken some C programming courses in my past and have a strong grasp of ideas for scripting as a whole and other related concepts, but I'm not even at amateur level when it comes to engine design or software development. I like to say that I know enough to be dangerous and have the chops to work through a problem reasonably well. That said I know where my technical limitations are and am confident enough to say that a lot of this is above my paygrade (but I'm here to learn).
 
-A byte match on its own proves very little, because code can be bent until the bytes line up. So **the goal is the source Relic actually wrote**, not 100% for the sake of it. [Strict rules](docs/METHODOLOGY.md#what-is-not-allowed) ban the usual tricks for forcing a match. Every change to Relic's source is a small, labelled patch, and everything that goes beyond running the compiler is [listed openly](docs/DECISIONS.md).
+Most of the technical work is done by an AI model *(Anthropic's Claude)* using Opus/Sonnet 5.5 and 5.6 to handle a good amount of analysis, scripting, other misc tools, and a good amount of the more technical writing. I direct the project, make the decisions and test the game. "We" on these pages means both of us. If the documentation is inaccurate or wrong in any particular section or area, please let me know so that I may make corrections.
 
-The results have been checked with repeated builds, separately written comparison programs and tests with known answers, but **no other person has verified them yet**. Anyone who wants to try is very welcome.
 
 ## What's in this repository
 
-Only documentation for now. The tools and patches will follow once the build works on more than one PC.
+Only documentation for now. The tools, software, scripts, and patches will follow once full byte-exact builds of the game are reproducible and the build works on more than one PC.
 
 | Page | What it covers |
 | --- | --- |
