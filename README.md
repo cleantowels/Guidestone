@@ -1,6 +1,6 @@
 # Project Guidestone
 
-The goal of Project Guidestone is to create **a byte-exact rebuild of Relic Entertainment's *Homeworld* (1999)** using the source code Relic Entertainment released in 2003, utilizing the same compilers and software that Relic Entertainment. We aim to locate and fill in any missing technical gaps as it pertains to the original software, tooling, and other documentation that Relic Entertainment would have used to build Homeworld from their official source code.
+The goal of Project Guidestone is to create **a byte-exact rebuild of Relic Entertainment's *Homeworld* (1999)** using the source code Relic Entertainment released in 2003, utilizing the same compilers and software that Relic Entertainment would have used. We aim to locate and fill in any missing technical gaps as it pertains to the original software, tooling, and other documentation that Relic Entertainment would have used to build Homeworld from their official source code.
 
 **This project is not a port or a modernization**; it will serve as a reference for how the original game was built, for game preservation purposes so that anyone who wants to know exactly what Relic Entertainment used to ship the original game late 90s has that information.
 
