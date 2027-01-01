@@ -58,6 +58,8 @@ The RDN source is newer than 1.05. These patches take later changes back. Relic'
 
 Without any one of these patches, exactly the functions or data it's meant for stop matching.
 
+**Confirmed by the OEM version:** *Raider Retreat* came out ten weeks after 1.05 and already has the newer state of patches 2, 4, 5, 6 and 7. So those are real changes by Relic. Patches 3 and 8 are still needed there, which means that change 3 was made after June 2000. For patch 8, the question remains open ([details](RAIDER-RETREAT.md#what-it-tells-us-about-retail-105)).
+
 **A candidate we don't use:** uncommenting the line `real32 range;` in `SetAIVecHeading` makes that function match in every retail version. But it may only work by shifting the compiler's memory, so the function stays on the open list.
 
 ## 3. The 13 compiler changes

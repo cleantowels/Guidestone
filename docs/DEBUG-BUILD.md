@@ -27,13 +27,13 @@ The debug information records the compiler of every file:
 | `Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 11.00` (Visual C++ 5.0) | nearly all |
 | `Intel C Compiler Version 4.0 98324 Beta-2` | `shader.c` and `knitransform.cpp` |
 
-Two graphics drivers in the same release, `rgl.dll` and `rglsw.dll`, name the same Intel build. They were linked seconds earlier. Without these lines, nobody would know which Intel compiler to look for.
+Two graphics drivers in the same release, `rgl.dll` and `rglsw.dll`, name the same Intel build. They were linked seconds earlier. Apart from [the drivers in the 1999 betas](COMPILERS.md#relics-drivers-from-1999), these are the only places that say which Intel compiler to look for.
 
 ## What it taught us
 
 - **The compiler settings**, including the user name `lmoloney`, which the code checks in one place.
 - **How Beta-2 behaves.** `shader.c` is the one game file where we have Relic's source *and* Beta-2's output.
-- **A link to retail.** Three functions in `shader.c` are in retail 1.05 exactly as Beta-2 compiled them here ([COMPILERS.md](COMPILERS.md#evidence-in-retail)).
+- **A link to retail.** Three functions in `shader.c` are in retail 1.05 exactly as Beta-2 compiled them here ([COMPILERS.md](COMPILERS.md#evidence-in-the-game-itself)).
 - **The Bink header.** The debug information shows how many things RAD's header declares and what some of them look like ([BINK.md](BINK.md)).
 
 ## How close the rebuild is

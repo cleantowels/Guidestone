@@ -157,6 +157,10 @@ A file counts as matching only when every one of its functions does. Of the 281 
 
 The same figures in machine-readable form are in [`progress/report.json`](../progress/report.json).
 
+## Raider Retreat (OEM 1.051)
+
+13,962 of 14,028 functions match (99.5%), and the file size is identical: 4,180,992 bytes. 62 of the 66 open functions are open in retail 1.05 as well. Details are in [RAIDER-RETREAT.md](RAIDER-RETREAT.md). We don't have figures for each file yet.
+
 ## RDN debug build
 
 The executable from Relic's 2003 release ([DEBUG-BUILD.md](DEBUG-BUILD.md)), 11,462,804 bytes.

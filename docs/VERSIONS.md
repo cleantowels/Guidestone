@@ -6,16 +6,19 @@ Homeworld had three official patches. This page lists the executables relevant h
 
 | Version | Where it comes from | Linked (UTC) | SHA-256 | Rebuilt here |
 | --- | --- | --- | --- | --- |
+| Beta 1 | saved by the community | 1999-04-22 20:45 | `a47a3762ba83abde966658c6128d38b789c1e98d3ae37c1e1ebd9dc0d7140aff` | no ([MP-BETAS.md](MP-BETAS.md)) |
+| Beta 2 | saved by the community | 1999-06-23 05:59 | `6c8e65d471830a820946522a36932a7e1ce9609728c3033715315e048b9221ac` | no ([MP-BETAS.md](MP-BETAS.md)) |
 | **1.0** | original CD | 1999-09-11 04:06 | `e0d9de3521c405859a166d6b662d4785b2ccc7a2f8dce650440df600a67d508b` | planned |
 | **1.03** | official patch | 1999-09-16 19:03 | `8e8b74c55bfa016ac20bb19330440068228d338c556670fe2482a192ed60b85d` | planned |
 | **1.04** | official patch | 1999-11-15 19:28 | `294268c58ec07f09c516100e5193184674a47cb990855088ef6177b6eb17a1cb` | planned |
 | **1.05** | official patch | 2000-03-28 00:47 | `f4b394e0b12b0e3aeaf3e0a8ffda8925f6f06297b0e504ec5bfac1eb299e6819` | **yes, 65 functions open** |
 | 1.05, multi-language | official patch | | `eba1db9f07292e6c0fd69c3f2945c8891cd31342f7d8f1f9f0d199fae06a8efe` | no |
+| **OEM 1.051** (*Raider Retreat*) | saved by the community | 2000-06-07 18:31 | `b7cefa3b66301bec62504902fa0d63aff57b1245d6db442500f396cf990a0187` | **yes, 66 functions open** ([RAIDER-RETREAT.md](RAIDER-RETREAT.md)) |
 | **RDN debug build** ("1.06") | Relic's 2003 release | 2003-08-22 00:29 | `4e2953d5665be3ccf564a293743bafb4003f1a38e75648fd121f509c302a63e2` | **yes, 4 bytes open** |
 
-1.0 and 1.03 are 4,084,224 bytes, 1.04 and 1.05 are 4,183,040, and the debug build is 11,462,804.
+1.0 and 1.03 are 4,084,224 bytes, 1.04 and 1.05 are 4,183,040, the OEM version is 4,180,992, and the debug build is 11,462,804. The betas are 3,381,760 and 3,824,128.
 
-Patches 1.01 and 1.02 have never turned up, although the 1.03 readme lists "changes to version 1.02". There was also an OEM version, 1.051, which we don't have ([WANTED.md](../WANTED.md)).
+Patches 1.01 and 1.02 have never turned up, although the 1.03 readme lists "changes to version 1.02".
 
 ## The official patches
 

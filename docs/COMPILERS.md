@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | Most of the RDN debug build; 39 files of retail 1.05 | Microsoft Visual C++ 5.0 with Service Pack 3 | identified and available |
 | 2 files of the RDN debug build | Intel C/C++ 4.0 **Beta-2, build 98324** | identified, **missing** |
-| 242 files of retail 1.05 | Intel C/C++ 4.0, probably the same build | **missing** |
+| 242 files of retail 1.05 | Intel C/C++ 4.0, very likely the same build | **missing** |
 | Mission scripts | Relic's `kas2c`, then Visual C++ | included in the RDN release |
 
 ## Contents
@@ -32,9 +32,21 @@ Relic's documentation says to use Visual C++ 5.0 and not 6.0. It doesn't mention
 
 The debug build of `Homeworld.exe`, `rgl.dll` and `rglsw.dll` all contain the text `Intel C Compiler Version 4.0 98324 Beta-2`. Intel's build numbers appear to be dates (year, then day of the year), which would make this November 20, 1998.
 
-### Evidence in retail
+### Relic's drivers from 1999
 
-Retail has no debug information, so it doesn't name its compiler. Three things point to Beta-2:
+The 2003 release alone doesn't show what Relic used four years earlier. The [multiplayer betas](MP-BETAS.md) do. Their graphics drivers still have debug information, and it contains the same text, `Intel C Compiler Version 4.0 98324 Beta-2`:
+
+| Driver | Linked |
+| --- | --- |
+| `rglfx.dll` (3dfx) | March 18, 1999 |
+| `rgl.dll`, `rglsw.dll` | April 22, 1999, about an hour before the beta's `Homeworld.exe` |
+| `rgl.dll`, `rglsw.dll` | June 19, 1999 |
+
+These drivers are Relic's own work, and their source is part of the 2003 release. So **Relic was using Beta-2 in the spring of 1999**, even though the first official release was probably out by then. Strictly speaking, this shows what built the drivers, not the game.
+
+### Evidence in the game itself
+
+The game has no debug information in any public version, so it doesn't name its compiler. Four things point to Beta-2:
 
 1. **Its own code is in there.** These functions of `shader.c` are in retail 1.05 byte for byte as Beta-2 compiled them for the RDN debug build. Unmodified build 99100 was tried with 61 different setups and never produced any of them.
 
@@ -55,7 +67,20 @@ Retail has no debug information, so it doesn't name its compiler. Three things p
 
 3. **Intel's update notes.** Build 99057 changed when the stack is aligned, and build 99078 improved certain 64-bit comparisons. Retail still behaves the old way in both areas.
 
-**This points to something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A neighboring beta or the first official release, 99026, can't be ruled out. The same compiler seems to have been used from 1.0 to 1.05: the JPEG library, which doesn't depend on Relic's own code, is identical in all of them.
+4. **The "handwriting" of all versions.** From the same source, unmodified 99100 and our [stand-in](#the-stand-in) produce different code in hundreds of places. We checked which of the two variants each version of the game contains:
+
+   | Version | Like 99100 | Like Beta-2 (our stand-in) |
+   | --- | ---: | ---: |
+   | Beta 1, April 1999 | 3 | **134** |
+   | Beta 2, June 1999 | 3 | **142** |
+   | Demo, September 1999 | 5 | **368** |
+   | Retail 1.0 | 3 | **373** |
+   | Retail 1.05 | 4 | **406** |
+   | OEM 1.051, June 2000 | 3 | **400** |
+
+   For 1.05 this proves little, because the stand-in was developed on it. The betas weren't used for that, although they share part of their code with 1.05.
+
+**This points to something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A close relative can't be ruled out, such as a neighboring beta or the first official release, 99026. But since Relic's drivers still name Beta-2 in June 1999, 99026 has become less likely. The same compiler seems to have been used from April 1999 to June 2000.
 
 ## Known builds of Intel's compiler
 

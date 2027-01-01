@@ -28,6 +28,9 @@ A claim about matching bytes is only worth something if others can repeat it. Th
 | Patch 1.05, multi-language | [Patch & Go 11/12 2000](https://archive.org/details/patch-go-111200) | `964d942025b4d2ebaf26570af203a5e8c52112381e029d6c0aefd35c9171fc33` |
 | Demo, September 1999 | [HomeworldDemo](https://archive.org/details/HomeworldDemo) | `792c9cc3c845498f2cacb744d770bde2c1e758bb29d434d0a10bcb274a335a10` |
 | Multiplayer beta, April 1999 | [homeworld-multiplayer-beta-1999-04-20](https://archive.org/details/homeworld-multiplayer-beta-1999-04-20) | `24d6c6dab968c47f03b78a4298e09c319dcd0ca1e68b00298ba0a002a45ae936` |
+| Multiplayer beta 1, CD image (`HWMP_BETA_042099.iso`) | the Homeworld community, kept for years | `4ab9994b7781fcc5f12e1fd973c2bf5d8f5e7fdbe8b5844ca4f32e1436ca98ae` |
+| Multiplayer beta 2, CD image (`HWMP_BETA_070199.iso`) | the Homeworld community, kept for years | `5920027ed75b76826ba25dbe6e8d37ac3b09f82f2792cf1d8b1e34a2015c7842` |
+| *Raider Retreat* (`hw-raiders-retreat.exe`) | the Homeworld community, kept for years | `52c901e6d1e9b1da9afe69043c28b8c5b233f351f1f03305ab89afc48a6f1b23` |
 
 The magazine CDs are raw disc images, so the patches have to be extracted from them.
 

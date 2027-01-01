@@ -19,6 +19,7 @@ In short: we are _really damn_ close.
 | --- | --- |
 | **RDN debug build ("1.06")** | Rebuilt, except for 4 bytes of the program |
 | **Retail 1.05** | 99.5% of its functions are identical to Relic's, and it runs |
+| **Raider Retreat (OEM 1.051)** | 99.5% of its functions are identical, not started yet |
 | **Retail 1.04, 1.03 and 1.0** | Next in line, once 1.05 is done |
 
 *We call the RDN version "1.06", because its source is slightly newer than the last official patch.*
@@ -56,6 +57,8 @@ Only documentation for now. The tools, software, scripts, and patches will follo
 | [RDN-RELEASE.md](docs/RDN-RELEASE.md) | What Relic released in 2003, and what was missing from it |
 | [SOURCE-TREE.md](docs/SOURCE-TREE.md) | How Relic laid out the source, and which part is built how |
 | [VERSIONS.md](docs/VERSIONS.md) | The releases of `Homeworld.exe`, and what each patch changed |
+| [RAIDER-RETREAT.md](docs/RAIDER-RETREAT.md) | The OEM version of 2000, and how close our build of it is |
+| [MP-BETAS.md](docs/MP-BETAS.md) | The two multiplayer betas of 1999, and all of Relic's command line switches |
 | [DEBUG-BUILD.md](docs/DEBUG-BUILD.md) | The debug build in Relic's release, and what it taught us |
 | [BINK.md](docs/BINK.md) | The missing Bink video header, and how it was rebuilt |
 | [COMPILERS.md](docs/COMPILERS.md) | How we identified the compilers and their settings, and the search for Beta-2 |
@@ -76,6 +79,7 @@ No game files, no source code by Relic, no compilers (original or modified) and 
 - **[wibo](https://github.com/decompals/wibo)**, **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** and **Wine**.
 - The people who preserve old discs on **[archive.org](https://archive.org)**.
 - The fine folks in the HWU Modding Discord.
+- The Homeworld community members who saved the multiplayer betas and Raider Retreat.
 - The Fallout 3, Fallout New Vegas, and Fallout 4 Decompilation projects that also inspired this project and whose Github structure and designs also influenced the project page.
 
 ## Legal

@@ -18,6 +18,8 @@ Both builds use the same source, patches, settings and libraries. Only Intel's c
 | Size of `Homeworld.exe` | 3,072 bytes too long | identical |
 | **RDN debug build:** bytes of the program that differ | 672 | **4** |
 
+The OEM version *Raider Retreat* gives nearly the same picture: 199 open functions with the unmodified compiler, 66 with ours ([RAIDER-RETREAT.md](RAIDER-RETREAT.md#how-close-our-build-is)).
+
 ## What this shows
 
 - **Most of the result doesn't depend on our changes.** With Intel's own, untouched compiler, 98.6% of the functions already match retail 1.05. That's strong evidence that Relic's source and our eight patches are right. *(Like the 99.5%, this figure includes ready-made libraries, which match by themselves. Measured in bytes of Relic's own code, the difference between the two compilers is larger: 90.3% against 97.0%.)*

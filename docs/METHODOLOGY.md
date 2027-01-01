@@ -26,8 +26,9 @@ Relic's original Intel compiler, 4.0 Beta-2, hasn't been found. We work with a l
 | **Certain** | Which functions and bytes of our builds match the originals | Measured directly on the finished files, by two separate programs |
 | **Certain** | The compilers of the RDN debug build | Named in the file itself |
 | **Certain** | What differs between two official versions of the executable | Measured directly, without our compiler |
-| **Very likely** | Seven of the eight source patches | Exact matches, backed by Relic's own list of changes or by data in retail |
-| **Likely** | Retail was built with Beta-2 | Indirect evidence only. A neighboring build is possible |
+| **Very likely** | Seven of the eight source patches | Exact matches, backed by Relic's own list of changes, by data in retail or by the [OEM version](RAIDER-RETREAT.md#what-it-tells-us-about-retail-105) |
+| **Certain** | Relic used Beta-2 in the spring of 1999 | Named in [Relic's own graphics drivers](COMPILERS.md#relics-drivers-from-1999) of March, April and June 1999 |
+| **Very likely** | The game itself was built with Beta-2 | Several independent signs, but the game doesn't name its compiler. A close relative of Beta-2 would look the same |
 | **Likely** | Relic's source is right for the functions that are still open | Each of them matches with at least one of 33 compiler variants, but never all at once |
 | **Assumed** | How Beta-2 worked inside, including our 13 changes | Inferred from its output. We've never seen Beta-2 itself |
 | **Unknown** | Why exactly the last 65 functions differ | We think it's the compiler's memory layout, but can't prove it |
