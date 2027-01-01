@@ -22,7 +22,18 @@ This project would then aim to be used as core reference for any future Homeworl
 
 ![Matching code by area, retail 1.05](progress/areas.svg)
 
-These figures come from a **modified stand-in** for the missing compiler, Intel C/C++ 4.0 Beta-2. With the closest unmodified version we have, 195 functions of retail 1.05 don't match ([UNMODIFIED-COMPILER.md](docs/UNMODIFIED-COMPILER.md) compares the two). [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) has the figures for every area and file, including how they look when ready-made libraries aren't counted.
+### How much of this is down to our modified compiler?
+
+These figures come from a **modified stand-in** for the missing compiler, Intel C/C++ 4.0 Beta-2. To show what our changes do, we also built everything with the closest version we have, exactly as Intel shipped it:
+
+| | Intel's compiler, unmodified | Our modified version |
+| --- | ---: | ---: |
+| Retail 1.05: functions that match | 13,846 of 14,041 (98.6%) | **13,976 of 14,041 (99.5%)** |
+| Retail 1.05: functions still open | 195 | **65** |
+| Retail 1.05: Relic's own code that matches, in bytes | 90.3% | **97.0%** |
+| RDN debug build: bytes of the program that differ | 672 | **4** |
+
+So most of the result doesn't depend on our changes. [UNMODIFIED-COMPILER.md](docs/UNMODIFIED-COMPILER.md) lists every function that does, including three that our changes break. [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) has the figures for every area and file, including how they look when ready-made libraries aren't counted.
 
 
 > ### Can you help find a compiler?

@@ -60,7 +60,7 @@ Without any one of these patches, exactly the functions or data it's meant for s
 
 ## 3. The 13 compiler changes
 
-The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Open" is the number of functions of retail 1.05 that didn't match after each change, starting from 195. Later corrections outside the compiler brought it down to 65.
+The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Open" is the number of functions of retail 1.05 that didn't match after each change, starting from 195. Later corrections outside the compiler brought it down to 65. [UNMODIFIED-COMPILER.md](UNMODIFIED-COMPILER.md) compares the results with and without these changes, function by function.
 
 | # | What Beta-2 did differently | Open after | Confidence |
 | ---: | --- | ---: | --- |

@@ -6,6 +6,8 @@ Where the bytes of the two rebuilt executables come from, and how much of them m
 
 **The 99.5% in the README counts every function in the executable, including ready-made libraries, which match by themselves.** Counting only what is compiled from Relic's source, 10,980 of 11,045 functions match (99.4%). In bytes it's 97.0%, because the functions still open are larger than average.
 
+For the same figures with Intel's unmodified compiler, see [UNMODIFIED-COMPILER.md](UNMODIFIED-COMPILER.md).
+
 ## Retail 1.05
 
 ### Where the code comes from
