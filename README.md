@@ -69,10 +69,12 @@ No game files, no source code by Relic, no compilers (original or modified) and 
 
 ## Acknowledgments
 
-- **Relic Entertainment**, for making Homeworld, and for releasing its source.
+- **Relic Entertainment**, for making Homeworld, and for releasing its source. I love you guys so much.
 - **[infernal-machine-decomp-public](https://github.com/andrewspode/infernal-machine-decomp-public)**, which solved many of the same problems for another 1999 game. Its tools for Intel C/C++ 4.0 and its memory model for wibo made this project possible, and the structure of these pages follows its example.
 - **[wibo](https://github.com/decompals/wibo)**, **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** and **Wine**.
 - The people who preserve old discs on **[archive.org](https://archive.org)**.
+- The fine folks in the HWU Modding Discord
+- The the Fallout 3, Fallout New Vegas, and Fallout 4 Decompiliation projects that also inspired this project and whose Github structure and designs also influenced the project page.
 
 ## Legal
 
