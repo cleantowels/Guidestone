@@ -14,7 +14,9 @@ Nobody outside the project has verified them yet. Useful checks would be:
 If you think a conclusion is wrong or something else in our documentation is in correct; please say what you base it on: a measurement, a file and line, or something others can repeat. That's the standard we hold ourselves to as well ([METHODOLOGY.md](docs/METHODOLOGY.md)).
 
 ## Share what you remember
-If you worked on Homeworld, or on Intel's compiler or VTune, between 1998 and 2000, even small details can help: which CDs were on the shelf, who had access to beta versions, which PC built the releases.
+Massive shout out to any of the former developers from Relic Entertainment who may be digital hoarders and are holding onto any software, documentation or any other piece of information that would be potentially helpful for this project.
+
+Mega Bonus points to any former developers who worked at Barking Dog Studios and helped work with Homeworld Catacylsm. If you guys have ANY information about the same details here that you remember, or still have, PLEASE reach out!
 
 ## License of contributions
 
