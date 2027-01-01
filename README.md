@@ -84,7 +84,7 @@ No game files, no source code by Relic, no compilers (original or modified) and 
 
 ## Legal
 
-Homeworld and all other names belong to their respective owners. This is an unofficial fan project. It isn't connected with or endorsed by Relic Entertainment, Sierra, Gearbox, Intel, Microsoft, Take-Two, RAD Game Tools, Epic Games, or anyone else whose rights or software are involved in this project.
+Homeworld and all other names belong to their respective owners. This is an unofficial fan project. It isn't connected with or endorsed by Relic Entertainment, Sierra, Gearbox, Intel, Microsoft, 2K, RAD Game Tools, Epic Games, or anyone else whose rights or software are involved in this project.
 
 ## License
 
