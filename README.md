@@ -13,6 +13,8 @@ This project would then aim to be used as core reference for any future Homeworl
 
 ## Status
 
+In short, we are _really damn_ close to being able to meet our primary project goals for reproducing a byte-exact binary of Homeworld version 1.05, and also being able to recreate a byte-matching build of Homeworld 1.06. However the last remaining hurdles and problems are likely going to be the most difficult one to overcome and that comes down to missing a specific piece of software. Specifically we are missing the exact compiler that Relic Entertainment used to build Homeworld. Because of that we are unable to create a byte-exact build of any version of the game.
+
 | Executable | Functions matching | |
 | --- | ---: | --- |
 | **RDN debug build** (2003) | all but one | 4 bytes of the program differ |
