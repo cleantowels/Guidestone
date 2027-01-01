@@ -1,6 +1,6 @@
 # Raider Retreat, the OEM version 1.051
 
-*Homeworld: Raider Retreat* is a shortened version of Homeworld from June 2000. The game calls it the OEM version, so it was probably made to be bundled with other products. Its campaign has five missions, and the last one, "Turanic Raider Planetoid", isn't part of the normal game. Our copy was saved by the Homeworld community.
+*Homeworld: Raider Retreat* is a shortened version of Homeworld from June 2000. The game calls it the OEM version, so it was probably made to be bundled with other products. Its campaign has five missions, and the last one, "Turanic Raider Planetoid", isn't part of the normal game. The Homeworld Raider Retreat Mission is an official release by Relic. It is actually a mission set after mission 4 which did not make it into the final cut of Homeworld, however, it was fully completed and later released by Relic due to popular demand.
 
 Relic's 2003 source contains a setting for exactly this version. So we tried to build it, and it worked almost at once.
 
