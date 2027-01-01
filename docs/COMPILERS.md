@@ -76,7 +76,7 @@ The ones we haven't found are known from Intel's archived web pages. Updates aft
 
 ## The stand-in
 
-Build 99100 is about five months newer than Beta-2. Unmodified, it leaves 194 functions of retail 1.05 that don't match. So we worked out from Beta-2's output what it did differently, and changed a private copy of 99100 to do the same: 13 general rules, with no special cases for single functions. They're listed with their evidence in [DECISIONS.md](DECISIONS.md#3-the-13-compiler-changes).
+Build 99100 is about five months newer than Beta-2. Unmodified, it leaves 195 functions of retail 1.05 that don't match ([comparison](UNMODIFIED-COMPILER.md)). So we worked out from Beta-2's output what it did differently, and changed a private copy of 99100 to do the same: 13 general rules, with no special cases for single functions. They're listed with their evidence in [DECISIONS.md](DECISIONS.md#3-the-13-compiler-changes).
 
 **What that means for the results:** we've never seen Beta-2's own code. The changes reproduce what it did, not necessarily how. A match made with the stand-in is good evidence that the source is right, but only the real compiler can settle it.
 

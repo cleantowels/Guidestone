@@ -22,7 +22,7 @@ This project would then aim to be used as core reference for any future Homeworl
 
 ![Matching code by area, retail 1.05](progress/areas.svg)
 
-These figures come from a **modified stand-in** for the missing compiler, Intel C/C++ 4.0 Beta-2. With the closest unmodified version we have, 194 functions of retail 1.05 don't match. [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) has the figures for every area and file, including how they look when ready-made libraries aren't counted.
+These figures come from a **modified stand-in** for the missing compiler, Intel C/C++ 4.0 Beta-2. With the closest unmodified version we have, 195 functions of retail 1.05 don't match ([UNMODIFIED-COMPILER.md](docs/UNMODIFIED-COMPILER.md) compares the two). [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) has the figures for every area and file, including how they look when ready-made libraries aren't counted.
 
 
 > ### Can you help find a compiler?
@@ -58,6 +58,7 @@ Only documentation for now. The tools and patches will follow once the build wor
 | [DEBUG-BUILD.md](docs/DEBUG-BUILD.md) | The debug build in Relic's release, and what it taught us |
 | [BINK.md](docs/BINK.md) | The missing Bink video header, and how it was rebuilt |
 | [COMPILERS.md](docs/COMPILERS.md) | How we identified the compilers and their settings, and the search for Beta-2 |
+| [UNMODIFIED-COMPILER.md](docs/UNMODIFIED-COMPILER.md) | The results with Intel's unmodified compiler next to ours, function by function |
 | [COMPILER-INTERNALS.md](docs/COMPILER-INTERNALS.md) | What we learned about how Intel C/C++ 4.0 generates code |
 | [BUILD-PIPELINE.md](docs/BUILD-PIPELINE.md) | How the builds work, step by step |
 | [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) | Every download the builds depend on, with checksums |
