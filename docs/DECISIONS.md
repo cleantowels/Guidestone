@@ -31,7 +31,7 @@ None of these is program code or game data:
 
 ### Files compiled until the order is right
 
-Visual C++ 5.0 builds a clock-based number into the names of some C++ variables and sorts by those names. So the order of variables in `titanInterface.cpp` and `ClientCDKey.cpp` depends on *when* they're compiled. These two are compiled again until Relic's order appears, in both builds.
+Visual C++ 5.0 builds a clock-based number into the names of some C++ variables and sorts by those names. So the order of variables in `titanInterface.cpp` and `ClientCDKey.cpp` depends on *when* they're compiled. These two are compiled again until Relic's order appears, in all three builds. *Raider Retreat* has a different order in `ClientCDKey.cpp` than 1.05.
 
 ### The version without differences
 
@@ -86,7 +86,22 @@ The stand-in is Intel C/C++ 4.0 build 99100, changed to behave like Beta-2. "Ope
 
 **The best outside check** is code these rules weren't made for. When we first tried them on two graphics drivers that Beta-2 is known to have built, the share of identical functions rose from 61% to 85%.
 
-**What a review found:** it didn't show any of the changes to be wrong, but several probably reach the right result in a different way than Beta-2 did. For changes 1 and 12, a simpler rule gives exactly the same code for the whole game.
+### Checked against an Intel engine from December 1998
+
+On January 1, 2027, we got an independent check: a compiler engine that Intel built on December 16, 1998, less than four weeks after Beta-2 ([what it is](COMPILERS.md#an-engine-from-december-1998)). Two AI agents, working separately, compared it with our 13 changes. They agreed on 12 of them, and the last one was settled by reading and testing the code:
+
+| Changes | In Intel's engine of December 1998 |
+| --- | --- |
+| **1, 3, 4, 8, 11** | does the same as our change |
+| **5, 6, 12** | had its own rule with the same effect. **We now use Intel's rule** |
+| 7, 9, 10, 13 | works like the later version, 99100. So Intel had already changed this by December, or our change sits in a different place than the real cause |
+| 2 | has a third rule, which is clearly wrong for Beta-2: 124 open functions in Relic's drivers instead of 46. We kept ours |
+
+**What replacing 5, 6 and 12 changed:** nothing in the result. Retail 1.05 and *Raider Retreat* come out byte for byte the same as before, apart from the time stamp. With the rules of 99100 in their place, up to 51 more functions of 1.05 would be open.
+
+**What this doesn't prove:** December 1998 isn't Beta-2, as change 2 shows. The check makes eight of our changes more credible. It doesn't confirm them for Beta-2 itself.
+
+**What an earlier review found:** it didn't show any of the changes to be wrong, but some may reach the right result in a different way than Beta-2 did.
 
 **A known flaw:** change 11 uses a routine from Intel C 3.0. In one of 350 test programs, our version of it produced wrong code. Both places in Homeworld that use it match retail exactly, so the game isn't affected.
 

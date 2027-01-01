@@ -16,7 +16,7 @@ Relic's 2003 source contains a setting for exactly this version. So we tried to 
 
 - **Source:** Relic's 2003 release with the makefile's own setting for the OEM version, plus two of our [patches for 1.05](DECISIONS.md#2-source-patches-for-retail-105) (3 and 8). Without any patch, 73 functions are open.
 - **The open functions** are mostly the same as in retail 1.05: 62 are open in both. Four are open only here (`cloudNewLightning`, `cloudSetFog`, `mgCommandExecute`, `spScenarioBitmap`), and three match here but not in 1.05 (`hrInitBackground`, `nebSetFog`, `rmDrawTechListItem`).
-- **Checked twice:** two separately written programs find the same 66. The second one also reports 23 functions in `ClientCDKey.cpp`. That file's variables are sorted by the time of compiling ([why](DECISIONS.md#files-compiled-until-the-order-is-right)), and our build still uses the order of 1.05 there.
+- **Checked twice:** two separately written programs find the same 66. The variables in `ClientCDKey.cpp` are in a different order here than in 1.05. That order depends on the time of compiling, so the file is compiled again until Relic's order appears ([why](DECISIONS.md#files-compiled-until-the-order-is-right)).
 
 The rebuilt version hasn't been started yet.
 

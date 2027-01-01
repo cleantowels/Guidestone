@@ -14,7 +14,7 @@ Original discs and downloads, please. Cracked copies don't help, because there's
 
 | # | What | Around | Why |
 |---|---|---|---|
-| 4 | **Intel VTune Performance Enhancement Environment 4.0 CD** | 1999 | Intel's order page lists the C/C++ compiler as part of it. Sellers may only call it "VTune" |
+| 4 | **Intel VTune Performance Enhancement Environment 4.0 CD** | 1999 | Intel's order page lists the C/C++ compiler as part of it. Sellers may only call it "VTune". **Betas of it are just as interesting:** Beta 3 of December 1998 [turned up](docs/COMPILERS.md#an-engine-from-december-1998), without the C compiler, but helpful anyway |
 | 5 | **Intel Developers Insight CDs of February 1999** ("Technologies" and "Tools") | Feb 1999 | The disc archive.org lists under February 1999 is really the May 1999 one |
 
 ## Also useful

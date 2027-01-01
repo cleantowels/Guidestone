@@ -88,6 +88,7 @@ The game has no debug information in any public version, so it doesn't name its 
 | --- | --- | --- | --- |
 | 3.0, 98309 | Nov 5, 1998 | **yes** | An update to the older 3.0. Nearly all functions of `shader.c` come out different |
 | **4.0 Beta-2, 98324** | **Nov 20, 1998** | **no** | |
+| *4.0 engine in a Java compiler* | Dec 16, 1998 | **yes** | Not a C compiler, see [below](#an-engine-from-december-1998) |
 | 4.0, 99026 | Jan 26, 1999 | no | The first official release |
 | 4.0, 99057 | Feb 26, 1999 | no | Update |
 | 4.0, 99067 | Mar 8, 1999 | no | Update |
@@ -99,9 +100,22 @@ The ones we haven't found are known from Intel's archived web pages. Updates aft
 
 **We've searched** archive.org, the file index of DiscMaster, the Wayback Machine's copies of Intel's pages, and collections of old compilers. The most promising leads are physical CDs that aren't online, listed in [WANTED.md](../WANTED.md).
 
+### An engine from December 1998
+
+A member of the HWU Modding Discord found a beta of Intel's performance analyzer: VTune 4.0 Beta 3. It doesn't include the C compiler, but it has a compiler for Java, `jcom.exe`, that's built on the same engine as Intel C 4.0. Intel linked it on **December 16, 1998**, less than four weeks after Beta-2 and almost four months before 99100.
+
+- **Is it genuine?** We found no sign of tampering, and its dates fit together to within two seconds. There's no second copy to compare it with.
+- **Is it the same engine?** 2,086 of its longer functions are identical to ones in 99100, but only 90 to ones in Intel C 3.0.
+- **What we learned:** the sizes of the compiler's internal records and its memory manager are the same as in 99100. And eight of our 13 changes do what this engine does ([details](DECISIONS.md#checked-against-an-intel-engine-from-december-1998)).
+- **What it didn't solve:** we put about 1,550 of its routines into our stand-in, one at a time, and then 1,385 of them at once. None of this reliably fixes any of the 65 open functions.
+
+We only read the file and never ran it. Like all of Intel's software, it isn't published here.
+
 ## The stand-in
 
 Build 99100 is about five months newer than Beta-2. Unmodified, it leaves 195 functions of retail 1.05 that don't match ([comparison](UNMODIFIED-COMPILER.md)). So we worked out from Beta-2's output what it did differently, and changed a private copy of 99100 to do the same: 13 general rules, with no special cases for single functions. They're listed with their evidence in [DECISIONS.md](DECISIONS.md#3-the-13-compiler-changes).
+
+Three of these rules now follow an [Intel engine from December 1998](#an-engine-from-december-1998) instead of our own reconstruction.
 
 **What that means for the results:** we've never seen Beta-2's own code. The changes reproduce what it did, not necessarily how. A match made with the stand-in is good evidence that the source is right, but only the real compiler can settle it.
 
@@ -161,7 +175,9 @@ We think the functions still open come down to how Beta-2 arranged its own memor
 | two (two cases) | yes, both |
 | four | **no** |
 
-With four changes, having three of them right looks no better than having none. So if Beta-2 differs in that many places, or in a way that isn't on our list, this search can't find it. We've paused the search for that reason.
+With four changes, having three of them right looks no better than having none. So if Beta-2 differs in that many places, or in a way that isn't on our list, this search can't find it.
+
+**January 2027:** a better search can recognize many changes at once, as long as they're of a natural kind, for example all records of one type growing by the same amount. It went through 1.4 million such combinations without a match. Together with the [December 1998 engine](#an-engine-from-december-1998), that makes different record sizes an unlikely explanation. We've stopped this search until there's new evidence, which means the real Beta-2 or a build even closer to it.
 
 ## What is still open
 

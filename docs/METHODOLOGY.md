@@ -30,7 +30,8 @@ Relic's original Intel compiler, 4.0 Beta-2, hasn't been found. We work with a l
 | **Certain** | Relic used Beta-2 in the spring of 1999 | Named in [Relic's own graphics drivers](COMPILERS.md#relics-drivers-from-1999) of March, April and June 1999 |
 | **Very likely** | The game itself was built with Beta-2 | Several independent signs, but the game doesn't name its compiler. A close relative of Beta-2 would look the same |
 | **Likely** | Relic's source is right for the functions that are still open | Each of them matches with at least one of 33 compiler variants, but never all at once |
-| **Assumed** | How Beta-2 worked inside, including our 13 changes | Inferred from its output. We've never seen Beta-2 itself |
+| **Likely** | Eight of our 13 compiler changes | An [Intel engine from December 1998](COMPILERS.md#an-engine-from-december-1998) does the same |
+| **Assumed** | How Beta-2 worked inside, including the other five changes | Inferred from its output. We've never seen Beta-2 itself |
 | **Unknown** | Why exactly the last 65 functions differ | We think it's the compiler's memory layout, but can't prove it |
 
 **What the real compiler would settle:** whether our changes describe it correctly, whether patch 8 is a real source change, and whether each open function is a compiler difference or a source difference we've missed. Some conclusions on these pages may turn out to be wrong then, and we'll correct them.
