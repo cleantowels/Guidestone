@@ -14,7 +14,7 @@ Nobody outside the project has verified them yet. Useful checks would be:
 If you think a conclusion is wrong or something else in our documentation is in correct; please say what you base it on: a measurement, a file and line, or something others can repeat. That's the standard we hold ourselves to as well ([METHODOLOGY.md](docs/METHODOLOGY.md)).
 
 ## Share what you remember
-Massive shout out to any of the former developers from Relic Entertainment who may be digital hoarders and are holding onto any software, documentation or any other piece of information that would be potentially helpful for this project.
+Massive shout out to any of the former developers from Relic Entertainment who worked on Homeworld 1. If you have anything  that would be remotely helpful for this project, please ping me. The same goes out to any of the folks over at Blackbird Interactive and Gearbox and the work you all did with Homeworld Remastered.
 
 Mega Bonus points to any former developers who worked at Barking Dog Studios and helped work with Homeworld Catacylsm. If you guys have ANY information about the same details here that you remember, or still have, PLEASE reach out!
 
