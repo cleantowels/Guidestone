@@ -82,6 +82,21 @@ The game has no debug information in any public version, so it doesn't name its 
 
 **This points to something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A close relative can't be ruled out, such as a neighboring beta or the first official release, 99026. But since Relic's drivers still name Beta-2 in June 1999, 99026 has become less likely. The same compiler seems to have been used from April 1999 to June 2000.
 
+### Could it have been a different compiler?
+
+We tested that directly by building the whole of retail 1.05 with other compilers, from the same source. This is how many functions of the files we attribute to Intel's compiler can be found in the original (functions with 12 or more instructions):
+
+| Compiler | Found in retail 1.05 |
+| --- | ---: |
+| Microsoft Visual C++ 5.0 | 1 of 4,339 (0.0%) |
+| Intel C/C++ 3.0, build 98309 | 380 of 5,405 (7.0%) |
+| Intel C/C++ 4.0, build 99100, unmodified | 5,194 of 5,404 (96.1%) |
+| Our [stand-in](#the-stand-in) for Beta-2 | **5,319 of 5,382 (98.8%)** |
+
+- **The test itself works:** in the files that really come from Microsoft's compiler, it finds 862 of 890 functions.
+- **Intel 3.0** was released only about two weeks before Beta-2, but it's a late update of the older product line with a different engine. We compared it with every version from the April 1999 beta to *Raider Retreat* as well. It never finds more than 7%, and from the release version 1.0 on, there's nothing that only 3.0 gets right.
+- **What this can't tell:** whether it was exactly Beta-2 or a close relative of it. And Relic may have used other compilers before March 1999, the date of the earliest file we have.
+
 ## Known builds of Intel's compiler
 
 | Build | Date, if the number is one | Found? | |
@@ -177,7 +192,20 @@ We think the functions still open come down to how Beta-2 arranged its own memor
 
 With four changes, having three of them right looks no better than having none. So if Beta-2 differs in that many places, or in a way that isn't on our list, this search can't find it.
 
-**January 2027:** a better search can recognize many changes at once, as long as they're of a natural kind, for example all records of one type growing by the same amount. It went through 1.4 million such combinations without a match. Together with the [December 1998 engine](#an-engine-from-december-1998), that makes different record sizes an unlikely explanation. We've stopped this search until there's new evidence, which means the real Beta-2 or a build even closer to it.
+**January 2027:** a better search can recognize many changes at once, as long as they're of a natural kind, for example all records of one type growing by the same amount. It went through 1.4 million such combinations without a match. Together with the [December 1998 engine](#an-engine-from-december-1998), that makes different record sizes an unlikely explanation.
+
+Other ideas we tested, all without a match:
+
+| Idea | Tried |
+| --- | ---: |
+| Beta-2 clears its memory in a different order after each function | all 5,040 orders |
+| It had a bug and didn't clear some of its memory, or did it too late | 990 variants |
+| It gave variables longer or shorter internal names | 378 settings |
+| Its installation folders or the start of its memory were different | changes a few functions, not the cause |
+| The two Intel files of the debug build influence each other | no, each is compiled on its own |
+| The functions before a wrong one have something in common | 2,009 traits compared, nothing beyond their place in the file |
+
+We've stopped this search until there's new evidence, which means the real Beta-2 or a build even closer to it.
 
 ## What is still open
 

@@ -21,7 +21,7 @@ Original discs and downloads, please. Cracked copies don't help, because there's
 
 | # | What | Why |
 |---|---|---|
-| 6 | Paperwork for Beta-2: release notes, readme files, beta program mailings | Even a list of changes would help |
+| 6 | Paperwork for Intel's betas of 1998: release notes, readme files, lists of known problems or fixes, beta program mailings | Even a list of what was fixed after Beta-2 would help |
 | 7 | A debug or developer build of retail 1.0, 1.03, 1.04 or 1.05, or a `.map` or `.pdb` file from one | Would show what the source looked like at that point |
 | 8 | RAD's Bink SDK, version 0.8i (May 1999) | Would confirm the [rebuilt header](docs/BINK.md) |
 | 9 | Homeworld patches 1.01 and 1.02, if they ever existed | More versions to compare |

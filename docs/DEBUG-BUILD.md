@@ -45,6 +45,12 @@ Two graphics drivers in the same release, `rgl.dll` and `rglsw.dll`, name the sa
 
 Relic's source is used without any change, apart from the [Bink header](BINK.md) that was missing. What's copied from the original, and why, is in [DECISIONS.md](DECISIONS.md#values-copied-from-the-original).
 
+### The last 4 bytes
+
+They belong to a single multiplication in `shMultiplyHMatByHMatRot`, which multiplies two matrices. Relic's file loads one value and multiplies it by the other, and ours does it the other way around. The result is the same.
+
+Beta-2 chose the order by [the memory addresses of its own records](COMPILER-INTERNALS.md#1-operands-are-sorted-by-memory-address). Here it comes down to two distances between records, 136 and 112 bytes in our stand-in. For Relic's order, the second would have to be larger than the first. All other functions in the two Intel files match, so the difference must be small or rare, but 4 bytes aren't enough to tell what it is.
+
 ### The filler
 
 Some bytes in the debug information are never written by the tools. They contain whatever was in the computer's memory at that moment, so they hold leftovers from Relic's PC in 2003. We confirmed this by filling the memory with a known pattern: it appeared in exactly these places. They have no function, and there's no practical way to recreate them.

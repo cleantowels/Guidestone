@@ -105,7 +105,7 @@ On January 1, 2027, we got an independent check: a compiler engine that Intel bu
 
 **What an earlier review found:** it didn't show any of the changes to be wrong, but some may reach the right result in a different way than Beta-2 did.
 
-**A known flaw:** change 11 uses a routine from Intel C 3.0. In one of 350 test programs, our version of it produced wrong code. Both places in Homeworld that use it match retail exactly, so the game isn't affected.
+**A known flaw:** change 11 uses a routine from Intel C 3.0. In one of 350 test programs, the result was wrong. The cause isn't our version of the routine: Intel's own from December 1998 makes the same mistake in the same program. So it must be a later step of build 99100 that doesn't always cope with this older form. Both places in Homeworld that use it match retail exactly, so the game isn't affected.
 
 ## 4. Settings
 

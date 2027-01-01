@@ -68,7 +68,7 @@ Beta-2 decided differently from 99100. Our rule gives the right answer in all bu
 ## 6. Copies and repeated loads
 
 - **Copies.** When a type conversion turns out to be unnecessary, the compiler either uses the original value or makes a copy. Beta-2 copied less often. This was the change with the largest effect: it accounts for 49 functions.
-- **Repeated loads.** Beta-2 skipped loading a value again if it was still in a register. Build 99100 contains the same step, but the check it relies on always answers "no", so it's effectively switched off. The step can produce wrong code in rare cases, which may be why.
+- **Repeated loads.** Beta-2 skipped loading a value again if it was still in a register. Build 99100 contains the same step, but the check it relies on always answers "no", so it's effectively switched off. An [Intel engine from December 1998](COMPILERS.md#an-engine-from-december-1998) still has a real check there, and we now use it. Our own reconstruction could produce wrong code in rare cases. With Intel's check, more than 1,000 random test programs all gave the right result.
 
 ## 7. 64-bit comparisons
 
