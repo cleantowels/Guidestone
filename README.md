@@ -13,24 +13,19 @@ This project would then aim to be used as a core reference for any future Homewo
 
 ## Status
 
-In short: we are _really damn_ close. Using the RDN source code, its debug executable and the documentation that came with it, we can rebuild nearly all of retail version 1.05 and of the RDN debug build exactly. We call the RDN version "1.06", because its source is slightly newer than the last official patch.
+In short: we are _really damn_ close.
 
-The last hurdle is likely to be the hardest, and it comes down to one missing piece of software: the exact Intel compiler Relic Entertainment used. Without it, we can't create a byte-exact build of any version of the game. So we modified the closest version we could find to _act_ like it. That isn't an exact process, which is why this table shows the results both ways:
+| Version | Where it stands |
+| --- | --- |
+| **RDN debug build ("1.06")** | Rebuilt, except for 4 bytes of the program |
+| **Retail 1.05** | 99.5% of its functions are identical to Relic's, and it runs |
+| **Retail 1.04, 1.03 and 1.0** | Next in line, once 1.05 is done |
 
-| | Intel's compiler, unmodified | Our modified version |
-| --- | ---: | ---: |
-| Retail 1.05: functions that match | 13,846 of 14,041 (98.6%) | **13,976 of 14,041 (99.5%)** |
-| Retail 1.05: functions still open | 195 | **65** |
-| Retail 1.05: Relic's own code that matches, in bytes | 90.3% | **97.0%** |
-| RDN debug build ("1.06"): bytes of the program that differ | 672 | **4** |
+*We call the RDN version "1.06", because its source is slightly newer than the last official patch.*
 
-- **"Matches"** means identical to Relic's executable, byte for byte. If a single value is swapped, the function doesn't match and counts as *open* ([full definition](docs/METHODOLOGY.md#what-matching-means)).
-- **Does it run?** Our 1.05 starts and plays through mission 1. More tests are still to come ([details](docs/BUILDING.md#does-the-result-run)).
-- **Retail 1.04, 1.03 and 1.0** have been compared with each other, but not rebuilt yet ([what changed](docs/VERSIONS.md)).
+**What's holding us back:** we're missing the exact Intel compiler Relic used. We modified a later version to act like it, which gets us this far but not all the way. Even without our modifications, 98.6% of the functions in 1.05 match.
 
-![Matching code by area, retail 1.05](progress/areas.svg)
-
-More figures: [by area and file](docs/BYTE-BREAKDOWN.md) and [with and without our compiler changes](docs/UNMODIFIED-COMPILER.md).
+Want the details? See [what "matching" means](docs/METHODOLOGY.md#what-matching-means), the [figures for every file](docs/BYTE-BREAKDOWN.md), and the results [with and without our modifications](docs/UNMODIFIED-COMPILER.md).
 
 > ### Can you help find a compiler?
 > We're looking for **Intel C/C++ 4.0 Beta-2, build 98324**, from late 1998. If you have old Intel developer or VTune CDs from 1998 or 1999, or know someone who might, please see [WANTED.md](WANTED.md).
