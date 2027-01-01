@@ -34,7 +34,7 @@ These figures come from a **modified stand-in** for the missing compiler, Intel 
 
 ## How it's done
 
-I'm a system administrator, not a game developer. Most of the technical work is done by an AI model *(Anthropic's Claude)*: the analysis, the tools and much of the writing. I direct the project, make the decisions and test the game. "We" on these pages means both of us.
+I'm a Microsoft Systems Engineer and Systems Architect in my day, not a game developer. I've taken some C programming courses in my past and have a strong grasp of ideas for scripting as a whole and other related concepts, but I am by no means anywhere close to an amateur when it comes to engine design or software development. I like to say that I know enough to be dangerous and have the chops to work through a problem reasonably well. That said I know where my technical limitations are and am confident enough to say that a lot of this is above my paygrade (but I'm here to learn). Most of the technical work is done by an AI model *(Anthropic's Claude)* using Opus/Sonnet 5.5 and 5.6 to handle a good amount of analysis, scripting, other misc tools, and good number of the more technical the writing. I direct the project, make the decisions and test the game. "We" on these pages means both of us. If the documentation is in accurate or wrong in any particular section or area, please let me know so that I may make corrections.
 
 A byte match on its own proves very little, because code can be bent until the bytes line up. So **the goal is the source Relic actually wrote**, not 100% for the sake of it. [Strict rules](docs/METHODOLOGY.md#what-is-not-allowed) ban the usual tricks for forcing a match. Every change to Relic's source is a small, labelled patch, and everything that goes beyond running the compiler is [listed openly](docs/DECISIONS.md).
 
@@ -70,10 +70,12 @@ No game files, no source code by Relic, no compilers (original or modified) and 
 
 ## Acknowledgments
 
-- **Relic Entertainment**, for making Homeworld, and for releasing its source.
+- **Relic Entertainment**, for making Homeworld, and for releasing its source. I love you guys so much.
 - **[infernal-machine-decomp-public](https://github.com/andrewspode/infernal-machine-decomp-public)**, which solved many of the same problems for another 1999 game. Its tools for Intel C/C++ 4.0 and its memory model for wibo made this project possible, and the structure of these pages follows its example.
 - **[wibo](https://github.com/decompals/wibo)**, **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** and **Wine**.
 - The people who preserve old discs on **[archive.org](https://archive.org)**.
+- The fine folks in the HWU Modding Discord
+- The the Fallout 3, Fallout New Vegas, and Fallout 4 Decompiliation projects that also inspired this project and whose Github structure and designs also influenced the project page.
 
 ## Legal
 
