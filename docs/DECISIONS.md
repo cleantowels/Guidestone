@@ -60,6 +60,8 @@ Without any one of these patches, exactly the functions or data it's meant for s
 
 **Confirmed by the OEM version:** *Raider Retreat* came out ten weeks after 1.05 and already has the newer state of patches 2, 4, 5, 6 and 7. So those are real changes by Relic. Patches 3 and 8 are still needed there, which means that change 3 was made after June 2000. For patch 8, the question remains open ([details](RAIDER-RETREAT.md#what-it-tells-us-about-retail-105)).
 
+**More about patch 8:** retail reads a number as 16 bits where the RDN source has 32. Either Relic changed the source later, or Beta-2 shortened the number by itself. We compiled the unpatched source with Intel C 3.0 (1998), with 99100 (1999) and with our stand-in, also with 1,385 routines of the [December 1998 engine](COMPILERS.md#an-engine-from-december-1998) in it. None of them shortens the number. That makes a source change more likely, but only the real Beta-2 could prove it, so the patch stays "probable".
+
 **A candidate we don't use:** uncommenting the line `real32 range;` in `SetAIVecHeading` makes that function match in every retail version. But it may only work by shifting the compiler's memory, so the function stays on the open list.
 
 ## 3. The 13 compiler changes

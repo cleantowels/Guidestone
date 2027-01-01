@@ -19,7 +19,7 @@ In short: we are _really damn_ close.
 | --- | --- |
 | **RDN debug build ("1.06")** | Rebuilt, except for 4 bytes of the program |
 | **Retail 1.05** | 99.5% of its functions are identical to Relic's, and it runs |
-| **Raider Retreat (OEM 1.051)** | 99.5% of its functions are identical, not started yet |
+| **Raider Retreat (OEM 1.051)** | 99.5% of its functions are identical, and it runs |
 | **Retail 1.04, 1.03 and 1.0** | Next in line, once 1.05 is done |
 
 *We call the RDN version "1.06", because its source is slightly newer than the last official patch.*

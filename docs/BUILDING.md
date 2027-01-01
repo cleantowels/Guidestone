@@ -45,6 +45,6 @@ The rebuilt retail 1.05 was tested next to the official one, under Wine on Linux
 - [ ] Skirmish and multiplayer
 - [ ] Real Windows
 
-The rebuilt *Raider Retreat* hasn't been started yet.
+The rebuilt *Raider Retreat* runs as well. What was tested is listed in [RAIDER-RETREAT.md](RAIDER-RETREAT.md#how-close-our-build-is).
 
 Changing the screen resolution can freeze the game under Wine. The official executable does the same.

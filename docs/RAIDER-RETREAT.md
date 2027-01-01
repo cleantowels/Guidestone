@@ -18,7 +18,22 @@ Relic's 2003 source contains a setting for exactly this version. So we tried to 
 - **The open functions** are mostly the same as in retail 1.05: 62 are open in both. Four are open only here (`cloudNewLightning`, `cloudSetFog`, `mgCommandExecute`, `spScenarioBitmap`), and three match here but not in 1.05 (`hrInitBackground`, `nebSetFog`, `rmDrawTechListItem`).
 - **Checked twice:** two separately written programs find the same 66. The variables in `ClientCDKey.cpp` are in a different order here than in 1.05. That order depends on the time of compiling, so the file is compiled again until Relic's order appears ([why](DECISIONS.md#files-compiled-until-the-order-is-right)).
 
-The rebuilt version hasn't been started yet.
+**It runs.** On January 1, 2027, the rebuilt version was tested next to the original, under Wine:
+
+- [x] Intro videos and main menu
+- [x] Mission 5, "Turanic Raider Planetoid", played to the end, which also ends the campaign
+- [x] Saving and loading
+- [x] The advertising screens for the full game when quitting
+- [ ] Missions 1 to 4, the training and skirmish games
+
+Mission 5 was started directly. Relic's code has a shortcut for that, which is also in retail 1.05: if the game folder has a text file called `Warp.script`, a new single player game starts at the mission named there, with the fleet listed in it.
+
+```
+WarpTo 5
+WarpStartRU 4000
+WarpFleet HeavyInterceptor 10
+WarpFleet StandardFrigate 4
+```
 
 ## What it is
 
