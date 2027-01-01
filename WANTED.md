@@ -1,0 +1,34 @@
+# Wanted
+
+Original discs and downloads, please. Cracked copies don't help, because there's no way to tell what was changed in them.
+
+## Most wanted
+
+| # | What | Around | Why |
+|---|---|---|---|
+| 1 | **Intel C/C++ Compiler 4.0 Beta-2, build 98324** | Nov 1998 | Named in Relic's own files. Intel seems to have called it the "3.1 beta" at first |
+| 2 | **Intel C/C++ Compiler 4.0, build 99026** | Jan 1999 | The first official release. Could even be the build used for retail |
+| 3 | **Intel C/C++ 4.0 updates 99057, 99067, 99078, 99089** | Feb to Mar 1999 | Closer to Beta-2 than what we have; the older, the better. Files were named like `P99057.EXE` |
+
+## Where they might be
+
+| # | What | Around | Why |
+|---|---|---|---|
+| 4 | **Intel VTune Performance Enhancement Environment 4.0 CD** | 1999 | Intel's order page lists the C/C++ compiler as part of it. Sellers may only call it "VTune" |
+| 5 | **Intel Developers Insight CDs of February 1999** ("Technologies" and "Tools") | Feb 1999 | The disc archive.org lists under February 1999 is really the May 1999 one |
+
+## Also useful
+
+| # | What | Why |
+|---|---|---|
+| 6 | Paperwork for Beta-2: release notes, readme files, beta program mailings | Even a list of changes would help |
+| 7 | A debug or developer build of retail 1.0, 1.03, 1.04 or 1.05, or a `.map` or `.pdb` file from one | Would show what the source looked like at that point |
+| 8 | RAD's Bink SDK, version 0.8i (May 1999) | Would confirm the [rebuilt header](docs/BINK.md) |
+| 9 | Homeworld patches 1.01 and 1.02, if they ever existed, and the OEM version (1.051) | More versions to compare |
+
+## How to check what you have
+- **Compiler:** run `icl.exe` without any options. It prints its version and build number.
+- **Disc only:** a photo of the label and a list of the files on it is a great start.
+
+## Were you there?
+If you worked on Homeworld, or on Intel's compiler or VTune, between 1998 and 2000 and remember what was used, I'd love to hear from you. "I think my old boss had that CD" counts too.

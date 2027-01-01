@@ -1,0 +1,2051 @@
+{
+ "version": "1.05",
+ "functions": 11045,
+ "functions_matching": 10980,
+ "code": 2638080,
+ "code_matching": 2559574,
+ "areas": {
+  "Game": {
+   "functions": 5575,
+   "functions_matching": 5522,
+   "code": 1451904,
+   "code_matching": 1381608
+  },
+  "Ships": {
+   "functions": 342,
+   "functions_matching": 341,
+   "code": 91584,
+   "code_matching": 90784
+  },
+  "Win32": {
+   "functions": 1687,
+   "functions_matching": 1679,
+   "code": 430368,
+   "code_matching": 424974
+  },
+  "JPG": {
+   "functions": 247,
+   "functions_matching": 244,
+   "code": 72368,
+   "code_matching": 70352
+  },
+  "Missions": {
+   "functions": 3194,
+   "functions_matching": 3194,
+   "code": 591856,
+   "code_matching": 591856
+  }
+ },
+ "files": {
+  "Game/AIAttackMan.c": {
+   "functions": 24,
+   "functions_matching": 24,
+   "code": 9824,
+   "code_matching": 9824,
+   "open": []
+  },
+  "Game/AIDefenseMan.c": {
+   "functions": 23,
+   "functions_matching": 23,
+   "code": 6512,
+   "code_matching": 6512,
+   "open": []
+  },
+  "Game/AIEvents.c": {
+   "functions": 32,
+   "functions_matching": 32,
+   "code": 5056,
+   "code_matching": 5056,
+   "open": []
+  },
+  "Game/AIFleetMan.c": {
+   "functions": 22,
+   "functions_matching": 21,
+   "code": 7584,
+   "code_matching": 7392,
+   "open": [
+    "aifSkimHyperspaceRUs"
+   ]
+  },
+  "Game/AIHandler.c": {
+   "functions": 27,
+   "functions_matching": 27,
+   "code": 6016,
+   "code_matching": 6016,
+   "open": []
+  },
+  "Game/AIMoves.c": {
+   "functions": 270,
+   "functions_matching": 270,
+   "code": 41936,
+   "code_matching": 41936,
+   "open": []
+  },
+  "Game/AIOrders.c": {
+   "functions": 30,
+   "functions_matching": 30,
+   "code": 11696,
+   "code_matching": 11696,
+   "open": []
+  },
+  "Game/AIPlayer.c": {
+   "functions": 36,
+   "functions_matching": 36,
+   "code": 8448,
+   "code_matching": 8448,
+   "open": []
+  },
+  "Game/AIResourceMan.c": {
+   "functions": 22,
+   "functions_matching": 22,
+   "code": 5120,
+   "code_matching": 5120,
+   "open": []
+  },
+  "Game/AIShip.c": {
+   "functions": 26,
+   "functions_matching": 25,
+   "code": 17824,
+   "code_matching": 8960,
+   "open": [
+    "aishipFlyToPointAvoidingObjsFunc"
+   ]
+  },
+  "Game/AITeam.c": {
+   "functions": 81,
+   "functions_matching": 81,
+   "code": 12080,
+   "code_matching": 12080,
+   "open": []
+  },
+  "Game/AItrack.c": {
+   "functions": 24,
+   "functions_matching": 24,
+   "code": 12320,
+   "code_matching": 12320,
+   "open": []
+  },
+  "Game/AIUtilities.c": {
+   "functions": 115,
+   "functions_matching": 114,
+   "code": 33696,
+   "code_matching": 33360,
+   "open": [
+    "aiuGenerateCircularPath"
+   ]
+  },
+  "Game/AIVar.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 1856,
+   "code_matching": 1856,
+   "open": []
+  },
+  "Game/Alliance.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 2800,
+   "code_matching": 2800,
+   "open": []
+  },
+  "Game/animatic.c": {
+   "functions": 13,
+   "functions_matching": 13,
+   "code": 3216,
+   "code_matching": 3216,
+   "open": []
+  },
+  "Game/attack.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 4096,
+   "code_matching": 4096,
+   "open": []
+  },
+  "Game/autodownloadmap.c": {
+   "functions": 20,
+   "functions_matching": 20,
+   "code": 2800,
+   "code_matching": 2800,
+   "open": []
+  },
+  "Game/autolod.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 1040,
+   "code_matching": 1040,
+   "open": []
+  },
+  "Game/b-spline.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 1552,
+   "code_matching": 1552,
+   "open": []
+  },
+  "Game/battle.c": {
+   "functions": 28,
+   "functions_matching": 25,
+   "code": 11488,
+   "code_matching": 10220,
+   "open": [
+    "batGlobalFrequencyModifierSet",
+    "battleChatterAttempt",
+    "battleCanChatterAtThisTime"
+   ]
+  },
+  "Game/bigfile.c": {
+   "functions": 33,
+   "functions_matching": 33,
+   "code": 17712,
+   "code_matching": 17712,
+   "open": []
+  },
+  "Game/BitIO.c": {
+   "functions": 22,
+   "functions_matching": 22,
+   "code": 2288,
+   "code_matching": 2288,
+   "open": []
+  },
+  "Game/blobs.c": {
+   "functions": 28,
+   "functions_matching": 28,
+   "code": 13520,
+   "code_matching": 13520,
+   "open": []
+  },
+  "Game/bmp.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 384,
+   "code_matching": 384,
+   "open": []
+  },
+  "Game/bounties.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1616,
+   "code_matching": 1616,
+   "open": []
+  },
+  "Game/btg.c": {
+   "functions": 28,
+   "functions_matching": 28,
+   "code": 7264,
+   "code_matching": 7264,
+   "open": []
+  },
+  "Game/camera.c": {
+   "functions": 16,
+   "functions_matching": 16,
+   "code": 3280,
+   "code_matching": 3280,
+   "open": []
+  },
+  "Game/CameraCommand.c": {
+   "functions": 42,
+   "functions_matching": 40,
+   "code": 12160,
+   "code_matching": 11232,
+   "open": [
+    "CubicLogUnsigned",
+    "ccFocusOnPlayersMothership"
+   ]
+  },
+  "Game/Captaincy.c": {
+   "functions": 30,
+   "functions_matching": 30,
+   "code": 3936,
+   "code_matching": 3936,
+   "open": []
+  },
+  "Game/ChannelFSM.c": {
+   "functions": 16,
+   "functions_matching": 16,
+   "code": 1376,
+   "code_matching": 1376,
+   "open": []
+  },
+  "Game/chatting.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 528,
+   "code_matching": 528,
+   "open": []
+  },
+  "Game/clamp.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 640,
+   "code_matching": 640,
+   "open": []
+  },
+  "Game/clipper.c": {
+   "functions": 9,
+   "functions_matching": 9,
+   "code": 8288,
+   "code_matching": 8288,
+   "open": []
+  },
+  "Game/clouds.c": {
+   "functions": 46,
+   "functions_matching": 45,
+   "code": 15664,
+   "code_matching": 15328,
+   "open": [
+    "cloudCreateSystem"
+   ]
+  },
+  "Game/collision.c": {
+   "functions": 28,
+   "functions_matching": 28,
+   "code": 21696,
+   "code_matching": 21696,
+   "open": []
+  },
+  "Game/colpick.c": {
+   "functions": 47,
+   "functions_matching": 46,
+   "code": 10896,
+   "code_matching": 10352,
+   "open": [
+    "cpValueProcess"
+   ]
+  },
+  "Game/CommandLayer.c": {
+   "functions": 146,
+   "functions_matching": 146,
+   "code": 59040,
+   "code_matching": 59040,
+   "open": []
+  },
+  "Game/CommandNetwork.c": {
+   "functions": 68,
+   "functions_matching": 68,
+   "code": 16080,
+   "code_matching": 16080,
+   "open": []
+  },
+  "Game/CommandWrap.c": {
+   "functions": 24,
+   "functions_matching": 24,
+   "code": 5488,
+   "code_matching": 5488,
+   "open": []
+  },
+  "Game/consMgr.c": {
+   "functions": 86,
+   "functions_matching": 82,
+   "code": 23600,
+   "code_matching": 20496,
+   "open": [
+    "cmShipCostsDraw",
+    "cmSelectShipType",
+    "cmShipNumbersDraw",
+    "cmShipInfoDraw"
+   ]
+  },
+  "Game/crates.c": {
+   "functions": 15,
+   "functions_matching": 14,
+   "code": 6128,
+   "code_matching": 4240,
+   "open": [
+    "cratesGetBestCrateLocation"
+   ]
+  },
+  "Game/crc32.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 128,
+   "code_matching": 128,
+   "open": []
+  },
+  "Game/damage.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 3600,
+   "code_matching": 3600,
+   "open": []
+  },
+  "Game/Debug.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 784,
+   "code_matching": 784,
+   "open": []
+  },
+  "Game/demo.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 1968,
+   "code_matching": 1968,
+   "open": []
+  },
+  "Game/dock.c": {
+   "functions": 113,
+   "functions_matching": 107,
+   "code": 45872,
+   "code_matching": 38256,
+   "open": [
+    "FindNearestShipToDockAt",
+    "dockFlyToBottomOfDoor3",
+    "ShipDocksAtCarrierMother",
+    "R2atdockpathstart",
+    "R2spinintoplace",
+    "ShipDocksAtFuelPod"
+   ]
+  },
+  "Game/etg.c": {
+   "functions": 228,
+   "functions_matching": 228,
+   "code": 36208,
+   "code_matching": 36208,
+   "open": []
+  },
+  "Game/eval.c": {
+   "functions": 22,
+   "functions_matching": 22,
+   "code": 6240,
+   "code_matching": 6240,
+   "open": []
+  },
+  "Game/fastmath.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 304,
+   "code_matching": 304,
+   "open": []
+  },
+  "Game/FeFlow.c": {
+   "functions": 64,
+   "functions_matching": 64,
+   "code": 17184,
+   "code_matching": 17184,
+   "open": []
+  },
+  "Game/FeReg.c": {
+   "functions": 38,
+   "functions_matching": 38,
+   "code": 19680,
+   "code_matching": 19680,
+   "open": []
+  },
+  "Game/file.c": {
+   "functions": 22,
+   "functions_matching": 22,
+   "code": 8304,
+   "code_matching": 8304,
+   "open": []
+  },
+  "Game/flightman.c": {
+   "functions": 62,
+   "functions_matching": 62,
+   "code": 14496,
+   "code_matching": 14496,
+   "open": []
+  },
+  "Game/fontreg.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1520,
+   "code_matching": 1520,
+   "open": []
+  },
+  "Game/formation.c": {
+   "functions": 50,
+   "functions_matching": 50,
+   "code": 36576,
+   "code_matching": 36576,
+   "open": []
+  },
+  "Game/GameChat.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 5984,
+   "code_matching": 5984,
+   "open": []
+  },
+  "Game/gamepick.c": {
+   "functions": 31,
+   "functions_matching": 31,
+   "code": 7728,
+   "code_matching": 7728,
+   "open": []
+  },
+  "Game/Globals.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 416,
+   "code_matching": 416,
+   "open": []
+  },
+  "Game/gun.c": {
+   "functions": 19,
+   "functions_matching": 18,
+   "code": 13264,
+   "code_matching": 10528,
+   "open": [
+    "gunShoot"
+   ]
+  },
+  "Game/hash.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 928,
+   "code_matching": 928,
+   "open": []
+  },
+  "Game/HorseRace.c": {
+   "functions": 31,
+   "functions_matching": 30,
+   "code": 12784,
+   "code_matching": 10448,
+   "open": [
+    "hrInitBackground"
+   ]
+  },
+  "Game/hs.c": {
+   "functions": 31,
+   "functions_matching": 30,
+   "code": 7952,
+   "code_matching": 7006,
+   "open": [
+    "hsContinue"
+   ]
+  },
+  "Game/InfoOverlay.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 1920,
+   "code_matching": 1920,
+   "open": []
+  },
+  "Game/KAS.c": {
+   "functions": 41,
+   "functions_matching": 41,
+   "code": 6592,
+   "code_matching": 6592,
+   "open": []
+  },
+  "Game/KASFunc.c": {
+   "functions": 314,
+   "functions_matching": 314,
+   "code": 31168,
+   "code_matching": 31168,
+   "open": []
+  },
+  "Game/key.c": {
+   "functions": 16,
+   "functions_matching": 16,
+   "code": 1456,
+   "code_matching": 1456,
+   "open": []
+  },
+  "Game/KeyBindings.c": {
+   "functions": 14,
+   "functions_matching": 14,
+   "code": 4816,
+   "code_matching": 4816,
+   "open": []
+  },
+  "Game/knitransform.cpp": {
+   "functions": 16,
+   "functions_matching": 16,
+   "code": 3696,
+   "code_matching": 3696,
+   "open": []
+  },
+  "Game/LagPrint.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 384,
+   "code_matching": 384,
+   "open": []
+  },
+  "Game/launchMgr.c": {
+   "functions": 38,
+   "functions_matching": 38,
+   "code": 9936,
+   "code_matching": 9936,
+   "open": []
+  },
+  "Game/levelload.c": {
+   "functions": 49,
+   "functions_matching": 43,
+   "code": 19712,
+   "code_matching": 12832,
+   "open": [
+    "scriptSetResourcesCB",
+    "scriptSetShipsCB",
+    "SetInfoNeededForShipAndRelatedStaticInfo",
+    "llExcludeAsteroid",
+    "llExcludeGasCloud",
+    "scriptSetShipsToBeNeeded"
+   ]
+  },
+  "Game/linkedlist.c": {
+   "functions": 16,
+   "functions_matching": 16,
+   "code": 2848,
+   "code_matching": 2848,
+   "open": []
+  },
+  "Game/LOD.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 1792,
+   "code_matching": 1792,
+   "open": []
+  },
+  "Game/LZSS.C": {
+   "functions": 11,
+   "functions_matching": 11,
+   "code": 2592,
+   "code_matching": 2592,
+   "open": []
+  },
+  "Game/madLinkIn.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 4608,
+   "code_matching": 4608,
+   "open": []
+  },
+  "Game/matrix.c": {
+   "functions": 29,
+   "functions_matching": 29,
+   "code": 3552,
+   "code_matching": 3552,
+   "open": []
+  },
+  "Game/memory.c": {
+   "functions": 19,
+   "functions_matching": 19,
+   "code": 4960,
+   "code_matching": 4960,
+   "open": []
+  },
+  "Game/mesh.c": {
+   "functions": 49,
+   "functions_matching": 46,
+   "code": 20016,
+   "code_matching": 16592,
+   "open": [
+    "meshObjectRenderLit",
+    "meshObjectRenderLitRGL",
+    "meshObjectRenderLitRGLvx"
+   ]
+  },
+  "Game/meshanim.c": {
+   "functions": 19,
+   "functions_matching": 19,
+   "code": 4448,
+   "code_matching": 4448,
+   "open": []
+  },
+  "Game/mex.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 4256,
+   "code_matching": 4256,
+   "open": []
+  },
+  "Game/MultiplayerGame.c": {
+   "functions": 228,
+   "functions_matching": 228,
+   "code": 53024,
+   "code_matching": 53024,
+   "open": []
+  },
+  "Game/MultiplayerLANGame.c": {
+   "functions": 77,
+   "functions_matching": 77,
+   "code": 21536,
+   "code_matching": 21536,
+   "open": []
+  },
+  "Game/navlights.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1248,
+   "code_matching": 1248,
+   "open": []
+  },
+  "Game/nebulae.c": {
+   "functions": 73,
+   "functions_matching": 72,
+   "code": 23376,
+   "code_matching": 22542,
+   "open": [
+    "nebSetFog"
+   ]
+  },
+  "Game/netcheck.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 3136,
+   "code_matching": 3136,
+   "open": []
+  },
+  "Game/nis.c": {
+   "functions": 155,
+   "functions_matching": 151,
+   "code": 38992,
+   "code_matching": 29952,
+   "open": [
+    "nisStart",
+    "nisStaticOnExp",
+    "nisLoad",
+    "nisStaticDraw"
+   ]
+  },
+  "Game/Objectives.c": {
+   "functions": 24,
+   "functions_matching": 24,
+   "code": 3456,
+   "code_matching": 3456,
+   "open": []
+  },
+  "Game/objtypes.c": {
+   "functions": 45,
+   "functions_matching": 45,
+   "code": 1632,
+   "code_matching": 1632,
+   "open": []
+  },
+  "Game/options.c": {
+   "functions": 147,
+   "functions_matching": 147,
+   "code": 19440,
+   "code_matching": 19440,
+   "open": []
+  },
+  "Game/particle.c": {
+   "functions": 176,
+   "functions_matching": 176,
+   "code": 26640,
+   "code_matching": 26640,
+   "open": []
+  },
+  "Game/physics.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 10608,
+   "code_matching": 10608,
+   "open": []
+  },
+  "Game/pieplate.c": {
+   "functions": 20,
+   "functions_matching": 20,
+   "code": 12144,
+   "code_matching": 12144,
+   "open": []
+  },
+  "Game/ping.c": {
+   "functions": 26,
+   "functions_matching": 26,
+   "code": 6848,
+   "code_matching": 6848,
+   "open": []
+  },
+  "Game/PlugScreen.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 5904,
+   "code_matching": 5904,
+   "open": []
+  },
+  "Game/randy.c": {
+   "functions": 11,
+   "functions_matching": 11,
+   "code": 896,
+   "code_matching": 896,
+   "open": []
+  },
+  "Game/region.c": {
+   "functions": 43,
+   "functions_matching": 43,
+   "code": 7296,
+   "code_matching": 7296,
+   "open": []
+  },
+  "Game/rescollect.c": {
+   "functions": 26,
+   "functions_matching": 26,
+   "code": 8048,
+   "code_matching": 8048,
+   "open": []
+  },
+  "Game/researchapi.c": {
+   "functions": 32,
+   "functions_matching": 32,
+   "code": 5280,
+   "code_matching": 5280,
+   "open": []
+  },
+  "Game/researchgui.c": {
+   "functions": 47,
+   "functions_matching": 46,
+   "code": 14400,
+   "code_matching": 13472,
+   "open": [
+    "rmDrawTechListItem"
+   ]
+  },
+  "Game/SaveGame.c": {
+   "functions": 177,
+   "functions_matching": 177,
+   "code": 25232,
+   "code_matching": 25232,
+   "open": []
+  },
+  "Game/scenpick.c": {
+   "functions": 20,
+   "functions_matching": 20,
+   "code": 6992,
+   "code_matching": 6992,
+   "open": []
+  },
+  "Game/scroller.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 1360,
+   "code_matching": 1360,
+   "open": []
+  },
+  "Game/select.c": {
+   "functions": 36,
+   "functions_matching": 29,
+   "code": 28912,
+   "code_matching": 18320,
+   "open": [
+    "selStatusDraw0",
+    "selStatusDraw1",
+    "selStatusDraw2",
+    "selStatusDraw3",
+    "selStatusDraw4",
+    "selHotKeyNumbersSet",
+    "selHotKeyGroupRemoveReferences"
+   ]
+  },
+  "Game/sensors.c": {
+   "functions": 48,
+   "functions_matching": 48,
+   "code": 34816,
+   "code_matching": 34816,
+   "open": []
+  },
+  "Game/shader.c": {
+   "functions": 26,
+   "functions_matching": 24,
+   "code": 6400,
+   "code_matching": 4800,
+   "open": [
+    "shSpecularColour",
+    "shMultiplyHMatByHMatRot"
+   ]
+  },
+  "Game/shipselect.c": {
+   "functions": 68,
+   "functions_matching": 68,
+   "code": 8016,
+   "code_matching": 8016,
+   "open": []
+  },
+  "Game/shipview.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 7440,
+   "code_matching": 7440,
+   "open": []
+  },
+  "Game/singleplayer.c": {
+   "functions": 96,
+   "functions_matching": 96,
+   "code": 21616,
+   "code_matching": 21616,
+   "open": []
+  },
+  "Game/soundevent.c": {
+   "functions": 49,
+   "functions_matching": 49,
+   "code": 18912,
+   "code_matching": 18912,
+   "open": []
+  },
+  "Game/soundeventplay.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 4608,
+   "code_matching": 4608,
+   "open": []
+  },
+  "Game/SoundEventStop.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 224,
+   "code_matching": 224,
+   "open": []
+  },
+  "Game/speechevent.c": {
+   "functions": 32,
+   "functions_matching": 32,
+   "code": 14544,
+   "code_matching": 14544,
+   "open": []
+  },
+  "Game/star3d.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1184,
+   "code_matching": 1184,
+   "open": []
+  },
+  "Game/stats.c": {
+   "functions": 63,
+   "functions_matching": 63,
+   "code": 13760,
+   "code_matching": 13760,
+   "open": []
+  },
+  "Game/statscript.c": {
+   "functions": 58,
+   "functions_matching": 55,
+   "code": 12784,
+   "code_matching": 12496,
+   "open": [
+    "scriptSetCosAngSqrCB",
+    "scriptSetSinAngCB",
+    "scriptSetTanAngCB"
+   ]
+  },
+  "Game/Strings.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1216,
+   "code_matching": 1216,
+   "open": []
+  },
+  "Game/tactical.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 3360,
+   "code_matching": 3360,
+   "open": []
+  },
+  "Game/tactics.c": {
+   "functions": 38,
+   "functions_matching": 38,
+   "code": 10016,
+   "code_matching": 10016,
+   "open": []
+  },
+  "Game/task.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 3024,
+   "code_matching": 3024,
+   "open": []
+  },
+  "Game/taskbar.c": {
+   "functions": 47,
+   "functions_matching": 47,
+   "code": 10304,
+   "code_matching": 10304,
+   "open": []
+  },
+  "Game/teams.c": {
+   "functions": 8,
+   "functions_matching": 7,
+   "code": 3280,
+   "code_matching": 2768,
+   "open": [
+    "teColorAdjust"
+   ]
+  },
+  "Game/Timer.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 1856,
+   "code_matching": 1856,
+   "open": []
+  },
+  "Game/titannet.c": {
+   "functions": 39,
+   "functions_matching": 39,
+   "code": 5280,
+   "code_matching": 5280,
+   "open": []
+  },
+  "Game/TradeMgr.c": {
+   "functions": 43,
+   "functions_matching": 43,
+   "code": 8656,
+   "code_matching": 8656,
+   "open": []
+  },
+  "Game/transformer.c": {
+   "functions": 25,
+   "functions_matching": 25,
+   "code": 2192,
+   "code_matching": 2192,
+   "open": []
+  },
+  "Game/Tutor.c": {
+   "functions": 79,
+   "functions_matching": 78,
+   "code": 16480,
+   "code_matching": 11376,
+   "open": [
+    "tutDrawTextPointers"
+   ]
+  },
+  "Game/tweak.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 384,
+   "code_matching": 384,
+   "open": []
+  },
+  "Game/twiddle.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 368,
+   "code_matching": 368,
+   "open": []
+  },
+  "Game/UIcontrols.c": {
+   "functions": 84,
+   "functions_matching": 84,
+   "code": 26080,
+   "code_matching": 26080,
+   "open": []
+  },
+  "Game/undo.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 416,
+   "code_matching": 416,
+   "open": []
+  },
+  "Game/universe.c": {
+   "functions": 91,
+   "functions_matching": 91,
+   "code": 30752,
+   "code_matching": 30752,
+   "open": []
+  },
+  "Game/univupdate.c": {
+   "functions": 140,
+   "functions_matching": 140,
+   "code": 44384,
+   "code_matching": 44384,
+   "open": []
+  },
+  "Game/vector.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 2224,
+   "code_matching": 2224,
+   "open": []
+  },
+  "Game/Volume.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1712,
+   "code_matching": 1712,
+   "open": []
+  },
+  "JPG/INTERFCE.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1328,
+   "code_matching": 1328,
+   "open": []
+  },
+  "JPG/JCAPIMIN.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 992,
+   "code_matching": 992,
+   "open": []
+  },
+  "JPG/JCAPISTD.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 736,
+   "code_matching": 736,
+   "open": []
+  },
+  "JPG/JCCOEFCT.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 2688,
+   "code_matching": 2688,
+   "open": []
+  },
+  "JPG/JCCOLOR.c": {
+   "functions": 8,
+   "functions_matching": 7,
+   "code": 2272,
+   "code_matching": 1904,
+   "open": [
+    "cmyk_ycck_convert"
+   ]
+  },
+  "JPG/JCDCTMGR.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1808,
+   "code_matching": 1808,
+   "open": []
+  },
+  "JPG/JCHUFF.c": {
+   "functions": 14,
+   "functions_matching": 13,
+   "code": 4752,
+   "code_matching": 4496,
+   "open": [
+    "htest_one_block"
+   ]
+  },
+  "JPG/JCINIT.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 304,
+   "code_matching": 304,
+   "open": []
+  },
+  "JPG/JCMAINCT.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 624,
+   "code_matching": 624,
+   "open": []
+  },
+  "JPG/JCMARKER.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 3680,
+   "code_matching": 3680,
+   "open": []
+  },
+  "JPG/JCMASTER.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 2400,
+   "code_matching": 2400,
+   "open": []
+  },
+  "JPG/JCOMAPI.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 240,
+   "code_matching": 240,
+   "open": []
+  },
+  "JPG/JCPARAM.c": {
+   "functions": 9,
+   "functions_matching": 9,
+   "code": 2432,
+   "code_matching": 2432,
+   "open": []
+  },
+  "JPG/JCPREPCT.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1008,
+   "code_matching": 1008,
+   "open": []
+  },
+  "JPG/JCSAMPLE.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 1728,
+   "code_matching": 1728,
+   "open": []
+  },
+  "JPG/JCTRANS.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 1904,
+   "code_matching": 1904,
+   "open": []
+  },
+  "JPG/JDAPIMIN.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 1728,
+   "code_matching": 1728,
+   "open": []
+  },
+  "JPG/JDAPISTD.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 832,
+   "code_matching": 832,
+   "open": []
+  },
+  "JPG/JDATADST.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 464,
+   "code_matching": 464,
+   "open": []
+  },
+  "JPG/JDATASRC.c": {
+   "functions": 5,
+   "functions_matching": 5,
+   "code": 480,
+   "code_matching": 480,
+   "open": []
+  },
+  "JPG/JDCOEFCT.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1072,
+   "code_matching": 1072,
+   "open": []
+  },
+  "JPG/JDCOLOR.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 1808,
+   "code_matching": 1808,
+   "open": []
+  },
+  "JPG/JDDCTMGR.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 880,
+   "code_matching": 880,
+   "open": []
+  },
+  "JPG/JDHUFF.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 3696,
+   "code_matching": 3696,
+   "open": []
+  },
+  "JPG/JDINPUT.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 1984,
+   "code_matching": 1984,
+   "open": []
+  },
+  "JPG/JDMAINCT.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 2512,
+   "code_matching": 2512,
+   "open": []
+  },
+  "JPG/JDMARKER.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 9936,
+   "code_matching": 9936,
+   "open": []
+  },
+  "JPG/JDMASTER.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 1632,
+   "code_matching": 1632,
+   "open": []
+  },
+  "JPG/JDPOSTCT.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 528,
+   "code_matching": 528,
+   "open": []
+  },
+  "JPG/JDSAMPLE.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 2336,
+   "code_matching": 2336,
+   "open": []
+  },
+  "JPG/JDTRANS.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 464,
+   "code_matching": 464,
+   "open": []
+  },
+  "JPG/JERROR.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 592,
+   "code_matching": 592,
+   "open": []
+  },
+  "JPG/JFDCTFLT.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 1072,
+   "code_matching": 1072,
+   "open": []
+  },
+  "JPG/JFDCTFST.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 512,
+   "code_matching": 512,
+   "open": []
+  },
+  "JPG/JFDCTINT.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 736,
+   "code_matching": 736,
+   "open": []
+  },
+  "JPG/JIDCTFLT.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 2560,
+   "code_matching": 2560,
+   "open": []
+  },
+  "JPG/JIDCTFST.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 1072,
+   "code_matching": 1072,
+   "open": []
+  },
+  "JPG/JIDCTINT.c": {
+   "functions": 1,
+   "functions_matching": 0,
+   "code": 1392,
+   "code_matching": 0,
+   "open": [
+    "jpeg_idct_islow"
+   ]
+  },
+  "JPG/JMEMMGR.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 4656,
+   "code_matching": 4656,
+   "open": []
+  },
+  "JPG/JMEMNOBS.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "JPG/JUTILS.c": {
+   "functions": 5,
+   "functions_matching": 5,
+   "code": 320,
+   "code_matching": 320,
+   "open": []
+  },
+  "Generated/Mission01.c": {
+   "functions": 186,
+   "functions_matching": 186,
+   "code": 21248,
+   "code_matching": 21248,
+   "open": []
+  },
+  "Generated/Mission02.c": {
+   "functions": 304,
+   "functions_matching": 304,
+   "code": 61024,
+   "code_matching": 61024,
+   "open": []
+  },
+  "Generated/Mission03.c": {
+   "functions": 110,
+   "functions_matching": 110,
+   "code": 18320,
+   "code_matching": 18320,
+   "open": []
+  },
+  "Generated/Mission04.c": {
+   "functions": 224,
+   "functions_matching": 224,
+   "code": 30160,
+   "code_matching": 30160,
+   "open": []
+  },
+  "Generated/Mission05.c": {
+   "functions": 208,
+   "functions_matching": 208,
+   "code": 57456,
+   "code_matching": 57456,
+   "open": []
+  },
+  "Generated/Mission05_OEM.c": {
+   "functions": 202,
+   "functions_matching": 202,
+   "code": 30288,
+   "code_matching": 30288,
+   "open": []
+  },
+  "Generated/Mission06.c": {
+   "functions": 64,
+   "functions_matching": 64,
+   "code": 7840,
+   "code_matching": 7840,
+   "open": []
+  },
+  "Generated/Mission07.c": {
+   "functions": 146,
+   "functions_matching": 146,
+   "code": 21328,
+   "code_matching": 21328,
+   "open": []
+  },
+  "Generated/Mission08.c": {
+   "functions": 176,
+   "functions_matching": 176,
+   "code": 24672,
+   "code_matching": 24672,
+   "open": []
+  },
+  "Generated/Mission09.c": {
+   "functions": 108,
+   "functions_matching": 108,
+   "code": 11888,
+   "code_matching": 11888,
+   "open": []
+  },
+  "Generated/Mission10.c": {
+   "functions": 184,
+   "functions_matching": 184,
+   "code": 30768,
+   "code_matching": 30768,
+   "open": []
+  },
+  "Generated/Mission11.c": {
+   "functions": 52,
+   "functions_matching": 52,
+   "code": 11008,
+   "code_matching": 11008,
+   "open": []
+  },
+  "Generated/Mission12.c": {
+   "functions": 310,
+   "functions_matching": 310,
+   "code": 77520,
+   "code_matching": 77520,
+   "open": []
+  },
+  "Generated/Mission13.c": {
+   "functions": 148,
+   "functions_matching": 148,
+   "code": 23712,
+   "code_matching": 23712,
+   "open": []
+  },
+  "Generated/Mission14.c": {
+   "functions": 142,
+   "functions_matching": 142,
+   "code": 65648,
+   "code_matching": 65648,
+   "open": []
+  },
+  "Generated/Mission15.c": {
+   "functions": 44,
+   "functions_matching": 44,
+   "code": 7536,
+   "code_matching": 7536,
+   "open": []
+  },
+  "Generated/Mission16.c": {
+   "functions": 284,
+   "functions_matching": 284,
+   "code": 56400,
+   "code_matching": 56400,
+   "open": []
+  },
+  "Generated/Tutorial1.c": {
+   "functions": 302,
+   "functions_matching": 302,
+   "code": 35040,
+   "code_matching": 35040,
+   "open": []
+  },
+  "Ships/AdvanceSupportFrigate.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 336,
+   "code_matching": 336,
+   "open": []
+  },
+  "Ships/Carrier.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 1248,
+   "code_matching": 1248,
+   "open": []
+  },
+  "Ships/CloakGenerator.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 3232,
+   "code_matching": 3232,
+   "open": []
+  },
+  "Ships/DDDFrigate.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 3264,
+   "code_matching": 3264,
+   "open": []
+  },
+  "Ships/DefaultShip.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 832,
+   "code_matching": 832,
+   "open": []
+  },
+  "Ships/DefenseFighter.c": {
+   "functions": 20,
+   "functions_matching": 20,
+   "code": 5504,
+   "code_matching": 5504,
+   "open": []
+  },
+  "Ships/DFGFrigate.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 1360,
+   "code_matching": 1360,
+   "open": []
+  },
+  "Ships/Drone.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 160,
+   "code_matching": 160,
+   "open": []
+  },
+  "Ships/FloatingCity.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "Ships/GenericDefender.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 2512,
+   "code_matching": 2512,
+   "open": []
+  },
+  "Ships/GenericInterceptor.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 12112,
+   "code_matching": 12112,
+   "open": []
+  },
+  "Ships/GravWellGenerator.c": {
+   "functions": 21,
+   "functions_matching": 21,
+   "code": 4656,
+   "code_matching": 4656,
+   "open": []
+  },
+  "Ships/HeavyCorvette.c": {
+   "functions": 12,
+   "functions_matching": 12,
+   "code": 2048,
+   "code_matching": 2048,
+   "open": []
+  },
+  "Ships/HeavyCruiser.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 240,
+   "code_matching": 240,
+   "open": []
+  },
+  "Ships/IonCannonFrigate.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 240,
+   "code_matching": 240,
+   "open": []
+  },
+  "Ships/LightCorvette.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 288,
+   "code_matching": 288,
+   "open": []
+  },
+  "Ships/MinelayerCorvette.c": {
+   "functions": 14,
+   "functions_matching": 13,
+   "code": 5424,
+   "code_matching": 4624,
+   "open": [
+    "SetAIVecHeading"
+   ]
+  },
+  "Ships/MissileDestroyer.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1440,
+   "code_matching": 1440,
+   "open": []
+  },
+  "Ships/Mothership.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 3392,
+   "code_matching": 3392,
+   "open": []
+  },
+  "Ships/MultiGunCorvette.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 288,
+   "code_matching": 288,
+   "open": []
+  },
+  "Ships/P1IonArrayFrigate.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "Ships/P1MissileCorvette.c": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 1072,
+   "code_matching": 1072,
+   "open": []
+  },
+  "Ships/P1Mothership.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "Ships/P1StandardCorvette.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 288,
+   "code_matching": 288,
+   "open": []
+  },
+  "Ships/P2AdvanceSwarmer.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 288,
+   "code_matching": 288,
+   "open": []
+  },
+  "Ships/P2FuelPod.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "Ships/P2Mothership.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 272,
+   "code_matching": 272,
+   "open": []
+  },
+  "Ships/P2MultiBeamFrigate.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 944,
+   "code_matching": 944,
+   "open": []
+  },
+  "Ships/P2Swarmer.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 288,
+   "code_matching": 288,
+   "open": []
+  },
+  "Ships/P3StandardShip.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 256,
+   "code_matching": 256,
+   "open": []
+  },
+  "Ships/Probe.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 688,
+   "code_matching": 688,
+   "open": []
+  },
+  "Ships/ProximitySensor.c": {
+   "functions": 13,
+   "functions_matching": 13,
+   "code": 1776,
+   "code_matching": 1776,
+   "open": []
+  },
+  "Ships/RepairCorvette.c": {
+   "functions": 18,
+   "functions_matching": 18,
+   "code": 7104,
+   "code_matching": 7104,
+   "open": []
+  },
+  "Ships/ResearchShip.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 6880,
+   "code_matching": 6880,
+   "open": []
+  },
+  "Ships/ResourceCollector.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 208,
+   "code_matching": 208,
+   "open": []
+  },
+  "Ships/ResourceController.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 160,
+   "code_matching": 160,
+   "open": []
+  },
+  "Ships/SalCapCorvette.c": {
+   "functions": 47,
+   "functions_matching": 47,
+   "code": 21248,
+   "code_matching": 21248,
+   "open": []
+  },
+  "Ships/SensorArray.c": {
+   "functions": 4,
+   "functions_matching": 4,
+   "code": 224,
+   "code_matching": 224,
+   "open": []
+  },
+  "Ships/StandardDestroyer.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 240,
+   "code_matching": 240,
+   "open": []
+  },
+  "Ships/StandardFrigate.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 240,
+   "code_matching": 240,
+   "open": []
+  },
+  "Win32/avi.cpp": {
+   "functions": 13,
+   "functions_matching": 13,
+   "code": 1840,
+   "code_matching": 1840,
+   "open": []
+  },
+  "Win32/bink.c": {
+   "functions": 20,
+   "functions_matching": 20,
+   "code": 3904,
+   "code_matching": 3904,
+   "open": []
+  },
+  "Win32/ClientCDKey.cpp": {
+   "functions": 86,
+   "functions_matching": 86,
+   "code": 7696,
+   "code_matching": 7696,
+   "open": []
+  },
+  "Win32/color.c": {
+   "functions": 10,
+   "functions_matching": 10,
+   "code": 2960,
+   "code_matching": 2960,
+   "open": []
+  },
+  "Win32/ddraw.cpp": {
+   "functions": 5,
+   "functions_matching": 5,
+   "code": 784,
+   "code_matching": 784,
+   "open": []
+  },
+  "Win32/debugwnd.c": {
+   "functions": 15,
+   "functions_matching": 15,
+   "code": 5376,
+   "code_matching": 5376,
+   "open": []
+  },
+  "Win32/dxdraw.cpp": {
+   "functions": 6,
+   "functions_matching": 6,
+   "code": 3024,
+   "code_matching": 3024,
+   "open": []
+  },
+  "Win32/font.c": {
+   "functions": 26,
+   "functions_matching": 25,
+   "code": 8080,
+   "code_matching": 7552,
+   "open": [
+    "fontLoad"
+   ]
+  },
+  "Win32/glcaps.c": {
+   "functions": 44,
+   "functions_matching": 44,
+   "code": 4560,
+   "code_matching": 4560,
+   "open": []
+  },
+  "Win32/glcompat.c": {
+   "functions": 56,
+   "functions_matching": 55,
+   "code": 18240,
+   "code_matching": 16928,
+   "open": [
+    "glcRectSolidTexturedScaled2"
+   ]
+  },
+  "Win32/gldll.c": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 6288,
+   "code_matching": 6288,
+   "open": []
+  },
+  "Win32/light.c": {
+   "functions": 14,
+   "functions_matching": 13,
+   "code": 2816,
+   "code_matching": 2448,
+   "open": [
+    "_inplace_glify"
+   ]
+  },
+  "Win32/LinkEnd.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 16,
+   "code_matching": 16,
+   "open": []
+  },
+  "Win32/LinkStart.c": {
+   "functions": 1,
+   "functions_matching": 1,
+   "code": 16,
+   "code_matching": 16,
+   "open": []
+  },
+  "Win32/main.c": {
+   "functions": 74,
+   "functions_matching": 74,
+   "code": 14560,
+   "code_matching": 14560,
+   "open": []
+  },
+  "Win32/mainrgn.c": {
+   "functions": 80,
+   "functions_matching": 79,
+   "code": 46912,
+   "code_matching": 45408,
+   "open": [
+    "toDrawPulsedLine"
+   ]
+  },
+  "Win32/Md52.cpp": {
+   "functions": 7,
+   "functions_matching": 7,
+   "code": 4816,
+   "code_matching": 4816,
+   "open": []
+  },
+  "Win32/mixfft.c": {
+   "functions": 11,
+   "functions_matching": 10,
+   "code": 7856,
+   "code_matching": 7136,
+   "open": [
+    "fft_5"
+   ]
+  },
+  "Win32/mouse.c": {
+   "functions": 31,
+   "functions_matching": 31,
+   "code": 10464,
+   "code_matching": 10464,
+   "open": []
+  },
+  "Win32/prim2d.c": {
+   "functions": 39,
+   "functions_matching": 39,
+   "code": 18864,
+   "code_matching": 18864,
+   "open": []
+  },
+  "Win32/prim3d.c": {
+   "functions": 19,
+   "functions_matching": 19,
+   "code": 6192,
+   "code_matching": 6192,
+   "open": []
+  },
+  "Win32/Queue.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 688,
+   "code_matching": 688,
+   "open": []
+  },
+  "Win32/render.c": {
+   "functions": 57,
+   "functions_matching": 57,
+   "code": 21504,
+   "code_matching": 21504,
+   "open": []
+  },
+  "Win32/rglu.c": {
+   "functions": 19,
+   "functions_matching": 18,
+   "code": 3152,
+   "code_matching": 2990,
+   "open": [
+    "rgluPerspective"
+   ]
+  },
+  "Win32/rinit.cpp": {
+   "functions": 28,
+   "functions_matching": 28,
+   "code": 5744,
+   "code_matching": 5744,
+   "open": []
+  },
+  "Win32/screenshot.c": {
+   "functions": 2,
+   "functions_matching": 2,
+   "code": 768,
+   "code_matching": 768,
+   "open": []
+  },
+  "Win32/smixer.c": {
+   "functions": 12,
+   "functions_matching": 12,
+   "code": 8288,
+   "code_matching": 8288,
+   "open": []
+  },
+  "Win32/soundlow.c": {
+   "functions": 34,
+   "functions_matching": 34,
+   "code": 7392,
+   "code_matching": 7392,
+   "open": []
+  },
+  "Win32/sstglide.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 896,
+   "code_matching": 896,
+   "open": []
+  },
+  "Win32/sstream.c": {
+   "functions": 17,
+   "functions_matching": 17,
+   "code": 8160,
+   "code_matching": 8160,
+   "open": []
+  },
+  "Win32/Subtitle.c": {
+   "functions": 26,
+   "functions_matching": 26,
+   "code": 9184,
+   "code_matching": 9184,
+   "open": []
+  },
+  "Win32/texreg.c": {
+   "functions": 76,
+   "functions_matching": 76,
+   "code": 25936,
+   "code_matching": 25936,
+   "open": []
+  },
+  "Win32/TimeoutTimer.c": {
+   "functions": 8,
+   "functions_matching": 8,
+   "code": 432,
+   "code_matching": 432,
+   "open": []
+  },
+  "Win32/Titan.c": {
+   "functions": 3,
+   "functions_matching": 3,
+   "code": 352,
+   "code_matching": 352,
+   "open": []
+  },
+  "Win32/TitanInterface.cpp": {
+   "functions": 643,
+   "functions_matching": 643,
+   "code": 116576,
+   "code_matching": 116576,
+   "open": []
+  },
+  "Win32/TitanPacketMsg.cpp": {
+   "functions": 19,
+   "functions_matching": 19,
+   "code": 1600,
+   "code_matching": 1600,
+   "open": []
+  },
+  "Win32/trails.c": {
+   "functions": 47,
+   "functions_matching": 45,
+   "code": 19232,
+   "code_matching": 18432,
+   "open": [
+    "trailColorDesaturate",
+    "trailColorSaturate"
+   ]
+  },
+  "Win32/utility.c": {
+   "functions": 101,
+   "functions_matching": 101,
+   "code": 23296,
+   "code_matching": 23296,
+   "open": []
+  },
+  "Win32/wave.c": {
+   "functions": 14,
+   "functions_matching": 14,
+   "code": 1904,
+   "code_matching": 1904,
+   "open": []
+  }
+ }
+}

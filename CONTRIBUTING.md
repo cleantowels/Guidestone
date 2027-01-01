@@ -1,0 +1,25 @@
+# How you can help
+
+You don't need to be a programmer. The most useful contribution right now is a CD or software that would have been used at the time of the game's creation and build out.
+
+## Find the missing compiler
+Everything we're looking for is in [WANTED.md](WANTED.md). "I think my old boss had that CD" is a good reason to get in touch.
+
+## Check our results
+Nobody outside the project has verified them yet. Useful checks would be:
+- comparing your copy of the RDN release with [ours](docs/REPRODUCIBILITY.md#the-inputs), especially if it's from 2003
+- reviewing the evidence in [DECISIONS.md](docs/DECISIONS.md) and telling us where it's thin
+- running the compilers on real Windows NT 4 or 2000, which we haven't done
+- Sanity checking anything and everything we've done.
+
+If you think a conclusion is wrong, please say what you base it on: a measurement, a file and line, or something others can repeat. That's the standard we hold ourselves to as well ([METHODOLOGY.md](docs/METHODOLOGY.md)).
+
+## Share what you remember
+If you worked on Homeworld, or on Intel's compiler or VTune, between 1998 and 2000, even small details can help: which CDs were on the shelf, who had access to beta versions, which PC built the releases.
+
+## License of contributions
+
+By contributing text to this repository, you agree that it's published under the same license as the rest of the documentation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Contact
+Open an issue here, or look for nova on the HWU Discord server.

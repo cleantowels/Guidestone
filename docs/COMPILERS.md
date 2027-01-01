@@ -1,0 +1,145 @@
+# How the original toolchain was identified
+
+`Homeworld.exe` was built with two compilers. This page gives the evidence for each, the settings, and the search for the one that's missing.
+
+> **Please note:** Relic's original Intel compiler is still missing, so what we say about it is largely inferred from the code it produced and can't be confirmed yet. See [How sure we are](METHODOLOGY.md#how-sure-we-are).
+
+| Code | Compiler | Status |
+| --- | --- | --- |
+| Most of the RDN debug build; 38 files of retail 1.05 | Microsoft Visual C++ 5.0 with Service Pack 3 | identified and available |
+| 2 files of the RDN debug build | Intel C/C++ 4.0 **Beta-2, build 98324** | identified, **missing** |
+| 242 files of retail 1.05 | Intel C/C++ 4.0, very probably the same build | **missing** |
+| Mission scripts | Relic's `kas2c`, then Visual C++ | included in the RDN release |
+
+## Contents
+
+- [Visual C++ 5.0 SP3](#visual-c-50-sp3)
+- [Intel C/C++ 4.0 Beta-2: the missing one](#intel-cc-40-beta-2-the-missing-one)
+- [Known builds of Intel's compiler](#known-builds-of-intels-compiler)
+- [The stand-in](#the-stand-in)
+- [Compiler settings](#compiler-settings)
+- [Running 1990s compilers on a modern system](#running-1990s-compilers-on-a-modern-system)
+- [The search for Beta-2's differences](#the-search-for-beta-2s-differences)
+- [What is still open](#what-is-still-open)
+
+## Visual C++ 5.0 SP3
+
+Relic's documentation says to use Visual C++ 5.0 and not 6.0. It doesn't mention a service pack, but the executables do: they were linked with linker version **5.10**, which only came with Service Pack 3. With it, every file of the RDN debug build that Visual C++ compiled matches.
+
+## Intel C/C++ 4.0 Beta-2: the missing one
+
+### In the RDN release: certain
+
+The debug build of `Homeworld.exe`, `rgl.dll` and `rglsw.dll` all contain the text `Intel C Compiler Version 4.0 98324 Beta-2`. Intel's build numbers appear to be dates (year, then day of the year), which would make this November 20, 1998.
+
+### Evidence in retail
+
+Retail has no debug information, so it doesn't name its compiler. Three things point to Beta-2:
+
+1. **Its own code is in there.** These functions of `shader.c` are in retail 1.05 byte for byte as Beta-2 compiled them for the RDN debug build. Build 99100 was tried with 61 different setups and never produced any of them.
+
+   | Function | Bytes compared | Beta-2's code against retail | Best of 61 setups with 99100 |
+   | --- | ---: | --- | --- |
+   | `shInvertMatrix` | 501 | identical | different size |
+   | `shTransformNormal` | 270 | identical | 6 bytes differ |
+   | `shMultiplyHMatByHMatRot` | 233 | identical | 4 bytes differ |
+   | `shSpecularColour` | 1,108 | identical in 1.0 | different size |
+
+2. **Constants are stored in the opposite order.** How often is the constant used first also stored first?
+
+   | | |
+   | --- | ---: |
+   | Build 99100, whole game | 92% |
+   | **Retail 1.05**, same functions | **16%** |
+   | **Beta-2**, `shader.c` in the RDN debug build | **12%** |
+
+3. **Intel's update notes.** Build 99057 changed when the stack is aligned, and build 99078 improved certain 64-bit comparisons. Retail still behaves the old way in both areas.
+
+**So retail was built with something older than 99057 that behaves like Beta-2.** Beta-2 is the best fit. A neighboring beta or the first official release, 99026, can't be ruled out. The same compiler seems to have been used from 1.0 to 1.05: the JPEG library, which doesn't depend on Relic's own code, is identical in all of them.
+
+## Known builds of Intel's compiler
+
+| Build | Date, if the number is one | Found? | |
+| --- | --- | --- | --- |
+| 3.0, 98309 | Nov 5, 1998 | **yes** | An update to the older 3.0. 31 of 32 functions of `shader.c` come out different |
+| **4.0 Beta-2, 98324** | **Nov 20, 1998** | **no** | |
+| 4.0, 99026 | Jan 26, 1999 | no | The first official release |
+| 4.0, 99057 | Feb 26, 1999 | no | Update |
+| 4.0, 99067 | Mar 8, 1999 | no | Update |
+| 4.0, 99078 | Mar 19, 1999 | no | Update |
+| 4.0, 99089 | Mar 30, 1999 | no | Update |
+| 4.0, 99100 | Apr 10, 1999 | **yes** | A 14-day trial, and the base of our stand-in |
+
+The ones we haven't found are known from Intel's archived web pages. Updates after 99100, and versions such as 2.4 and 4.5, are further away from Beta-2, so we haven't tested them. Cracked copies of 4.0 also circulate; we don't use them.
+
+**We've searched** archive.org, the file index of DiscMaster, the Wayback Machine's copies of Intel's pages, and collections of old compilers. The most promising leads are physical CDs that aren't online, listed in [WANTED.md](../WANTED.md).
+
+## The stand-in
+
+Build 99100 is about five months newer than Beta-2. Unmodified, it leaves 194 functions of retail 1.05 that don't match. So we worked out from Beta-2's output what it did differently, and changed a private copy of 99100 to do the same: 13 general rules, with no special cases for single functions. They're listed with their evidence in [DECISIONS.md](DECISIONS.md#3-the-13-compiler-changes).
+
+**What that means for the results:** we've never seen Beta-2's own code. The changes reproduce what it did, not necessarily how. A match made with the stand-in is good evidence that the source is right, but only the real compiler can settle it.
+
+The modified copy isn't published, because it's Intel's software. The trial's 14-day limit is switched off with [intel-cc-4.0-setup](https://github.com/andrewspode/intel-cc-4.0-setup).
+
+## Compiler settings
+
+From Relic's makefile. Every file gets:
+
+```
+-c -MT -Zp4 -nologo -W2 -DWIN32 -Zl -D_WINSOCK_VERSION=1 -G6 -DHW_English -D__MSC__=yes -Zi
+```
+
+plus `-DHW_Debug` or `-DHW_Release`, the user name, and:
+
+| | Adds |
+| --- | --- |
+| Intel, release | `-Qwr137 /Ogitb1 /GsF` |
+| Intel, debug | `-Qwr137 -O2` |
+| Visual C++, C files without optimization | `-Od` |
+| Visual C++, C++ files | `-Od /GX /GR` |
+| Visual C++, missions | nothing |
+
+- We tried about 40 other combinations for the release build. None came closer than Relic's own.
+- `-Zi` (debug information) matters even for retail: with Intel's compiler, it changes the code.
+- Intel's headers have to come before Microsoft's, for both compilers.
+- 99100 has 573 hidden switches. We tried them one by one and in pairs, and none brings back Beta-2's behavior.
+
+## Running 1990s compilers on a modern system
+
+Microsoft's compiler gives the same output under Wine as on Windows, as far as we can tell. We have not yet tried to re-run the build attempts on a native Windows OS, or within an era-appropriate build of Windows.
+
+**Intel's doesn't necessarily**: its output depends on where things are in memory ([COMPILER-INTERNALS.md](COMPILER-INTERNALS.md#1-operands-are-sorted-by-memory-address)).
+
+We run it under [wibo](https://github.com/decompals/wibo) with the memory model of Windows NT that the [Infernal Machine project](https://github.com/andrewspode/infernal-machine-decomp-public) developed. Without that model, 20 of the 34 functions of `shader.c` match in the RDN debug build; with it, 33 do.
+
+## The search for Beta-2's differences
+
+The functions still open come down to how Beta-2 arranged its own memory. We've tried to find the difference by simulating the compiler's memory with changed rules and checking which setup puts everything in the right order.
+
+**The reference** is code where only the compiler is unknown: 13 files of Relic's graphics drivers, which Beta-2 is known to have built, and 30 files of the game that use none of Relic's own headers.
+
+| Tried | Combinations | Result |
+| --- | ---: | --- |
+| Single changes to record sizes and memory handling | 1,149 | no match |
+| Every pair of them | 656,465 | no match |
+| Larger differences, such as other rules for reusing memory | 3,215 | no match |
+| Those combined with a second change | 352,796 | no match |
+| Three changes at once, from a shorter list | 17.2 of 20.4 million | no match so far |
+
+**Is the search any good?** The simulation was compared with real modified compilers: it predicted most of the functions that really changed. And in a blind test, a separate AI agent built five compilers with secret changes:
+
+| Secret changes | Found? |
+| --- | --- |
+| none | yes, recognized as unchanged |
+| one | yes |
+| two (two cases) | yes, both |
+| four | **no** |
+
+With four changes, having three of them right looks no better than having none. So if Beta-2 differs in that many places, or in a way that isn't on our list, this search can't find it. We've paused the search for that reason.
+
+## What is still open
+
+- Whether retail was built with exactly 98324.
+- How Beta-2 arranged its records in memory.
+- Whether the compiler behaves differently on real Windows NT 4 or 2000. We've only used Wine and wibo.

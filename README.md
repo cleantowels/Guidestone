@@ -1,0 +1,85 @@
+# Project Guidestone
+
+**A byte-exact rebuild of Relic's *Homeworld* (1999)**: the source code Relic released in 2003, built with the same compilers Relic used, turned back into the original `Homeworld.exe`.
+
+**This repository is not a port or a modernisation**; it's a reference for how the original game was built, for preservation and for anyone who wants to know exactly what Relic shipped.
+
+It's also not a decompilation in the usual sense. Most projects like this have the compiler and have to recover the source. Here it's the other way round: Relic published the source through the Relic Developer's Network (RDN), but it's slightly newer than any version players ever had.
+
+The long-term goal of this project is to give the Homeworld community and other fans of the franchise a full source code history of the game: all official retail versions, the Raider Retreat standalone missions, the multiplayer beta, and any other demo or pre-release versions.
+
+This project would then aim to be used as core reference for any future Homeworld 1 preservation project should any other unknown versions of the game be discovered.
+
+## Status
+
+| Executable | Functions matching | |
+| --- | ---: | --- |
+| **RDN debug build** (2003) | all but one | 4 bytes of the program differ |
+| **Retail 1.05** (the last patch) | 13,976 of 14,041 (99.5%) | starts, and plays through mission 1 |
+| Retail 1.04, 1.03 and 1.0 | | compared with each other, not rebuilt yet |
+
+**What "matching" means here:** a function matches when our compiled version is identical, byte for byte, to the same function in Relic's executable. There's no partial credit: if a single value is swapped, the function doesn't match and counts as *open*. Only memory addresses are treated separately. They shift whenever something before them changes size, so they're set aside first and then checked one by one, to make sure they point to the same thing. The full definition is in [METHODOLOGY.md](docs/METHODOLOGY.md#what-matching-means).
+
+![Matching code by area, retail 1.05](progress/areas.svg)
+
+These figures come from a **modified stand-in** for the missing compiler, Intel C/C++ 4.0 Beta-2. With the closest unmodified version we have, 194 functions of retail 1.05 don't match. [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) has the figures for every area and file, including how they look when ready-made libraries aren't counted.
+
+
+> ### Can you help find a compiler?
+> The project is stuck on **Intel C/C++ 4.0 Beta-2, build 98324**, from late 1998. If you have old Intel developer or VTune CDs from 1998 or 1999, or know someone who might, please see [WANTED.md](WANTED.md).
+
+## How sure we are
+
+**Not everything on these pages is certain.** The exact Intel compiler Relic used is still missing. Until we have it, we can't be 100% sure of some of the claims made in this project, especially about how that compiler worked, which one built the retail versions, and why the remaining functions don't match. We say where something is proven, likely or only assumed, but conclusions may still change. [METHODOLOGY.md](docs/METHODOLOGY.md#how-sure-we-are) explains which is which.
+
+## How it's done
+
+I'm a system administrator, not a game developer. Most of the technical work is done by an AI model *(Anthropic's Claude)*: the analysis, the tools and much of the writing. I direct the project, make the decisions and test the game. "We" on these pages means both of us.
+
+A byte match on its own proves very little, because code can be bent until the bytes line up. So **the goal is the source Relic actually wrote**, not 100% for the sake of it. [Strict rules](docs/METHODOLOGY.md#what-is-not-allowed) ban the usual tricks for forcing a match. Every change to Relic's source is a small, labelled patch, and everything that goes beyond running the compiler is [listed openly](docs/DECISIONS.md).
+
+The results have been checked with repeated builds, separately written comparison programs and tests with known answers, but **no other person has verified them yet**. Anyone who wants to try is very welcome.
+
+## What's in this repository
+
+Only documentation for now. The tools and patches will follow once the build works on more than one PC.
+
+| Page | What it covers |
+| --- | --- |
+| [WANTED.md](WANTED.md) | The missing software and documents we're looking for |
+| [BYTE-BREAKDOWN.md](docs/BYTE-BREAKDOWN.md) | Where the bytes of the rebuilt executables come from, and figures for every area and file |
+| [BUILDING.md](docs/BUILDING.md) | What you need for a build, and which copies of the game work |
+| [METHODOLOGY.md](docs/METHODOLOGY.md) | The rules we follow, and what counts as a match |
+| [DECISIONS.md](docs/DECISIONS.md) | The evidence behind every source patch and compiler change, and everything copied from the original |
+| [DECISIONS-LIST.md](docs/DECISIONS-LIST.md) | Every function behind those decisions, and the 65 that are still open |
+| [RDN-RELEASE.md](docs/RDN-RELEASE.md) | What Relic released in 2003, and what was missing from it |
+| [SOURCE-TREE.md](docs/SOURCE-TREE.md) | How Relic laid out the source, and which part is built how |
+| [VERSIONS.md](docs/VERSIONS.md) | The releases of `Homeworld.exe`, and what each patch changed |
+| [DEBUG-BUILD.md](docs/DEBUG-BUILD.md) | The debug build in Relic's release, and what it taught us |
+| [BINK.md](docs/BINK.md) | The missing Bink video header, and how it was rebuilt |
+| [COMPILERS.md](docs/COMPILERS.md) | How we identified the compilers and their settings, and the search for Beta-2 |
+| [COMPILER-INTERNALS.md](docs/COMPILER-INTERNALS.md) | What we learned about how Intel C/C++ 4.0 generates code |
+| [BUILD-PIPELINE.md](docs/BUILD-PIPELINE.md) | How the builds work, step by step |
+| [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) | Every download the builds depend on, with checksums |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How you can help |
+
+## What isn't here
+
+No game files, no source code by Relic, no compilers (original or modified) and no files by RAD Game Tools. You need your own copy of the game and of the [RDN release](docs/RDN-RELEASE.md).
+
+## Acknowledgments
+
+- **Relic Entertainment**, for making Homeworld, and for releasing its source.
+- **[infernal-machine-decomp-public](https://github.com/andrewspode/infernal-machine-decomp-public)**, which solved many of the same problems for another 1999 game. Its tools for Intel C/C++ 4.0 and its memory model for wibo made this project possible, and the structure of these pages follows its example.
+- **[wibo](https://github.com/decompals/wibo)**, **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** and **Wine**.
+- The people who preserve old discs on **[archive.org](https://archive.org)**.
+
+## Legal
+
+Homeworld and all other names belong to their respective owners. This is an unofficial fan project. It isn't connected with or endorsed by Relic Entertainment, Sierra, Gearbox, Intel, Microsoft, Take-Two, RAD Game Tools, Epic Games, or anyone else whose rights or software are involved in this project.
+
+## License
+
+The documentation in this repository is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). You're free to use, share and adapt it, as long as you credit Project Guidestone, link to the license, say what you changed, and publish adapted versions under the same license.
+
+This covers only what was written for this project. It doesn't cover Homeworld itself, Relic's source code, or any other software mentioned here.
